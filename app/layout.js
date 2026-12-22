@@ -1,4 +1,5 @@
 import { Andika, Bagel_Fat_One } from "next/font/google";
+import AppShell from "@/components/organisms/AppShell/AppShell";
 import "./globals.css";
 import "./habitats.css";
 
@@ -11,9 +12,11 @@ const title = Bagel_Fat_One({ subsets: ["latin"], weight: "400", variable: "--fo
 export const metadata = {
   title: "Que bicho é esse?",
   description: "Jogo calmo para ver, ouvir e falar o nome dos animais.",
+  appleWebApp: { capable: true, title: "Que bicho?" },
+  icons: { apple: "/icones/icone-192.png" },
 };
 
-export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#fdeeb0" };
+export const viewport = { width: "device-width", initialScale: 1, maximumScale: 1, userScalable: false, viewportFit: "cover", themeColor: "#fdeeb0" };
 
 // Antes da primeira pintura: quem desligou as animações não vê nem a primeira.
 // E a abertura do papagaio é ligada aqui: toda vez que o app abre do zero em "/", nunca ao voltar por dentro do jogo.
@@ -25,6 +28,7 @@ export default function RootLayout({ children }) {
       <body>
         <script dangerouslySetInnerHTML={{ __html: motionScript }} />
         {children}
+        <AppShell />
       </body>
     </html>
   );

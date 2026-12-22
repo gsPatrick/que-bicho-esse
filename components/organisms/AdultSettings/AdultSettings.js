@@ -5,6 +5,7 @@ import Button from "@/components/atoms/Button/Button";
 import Icon from "@/components/atoms/Icon/Icon";
 import AdultProgress from "@/components/organisms/AdultProgress/AdultProgress";
 import useAnimalSound from "@/hooks/useAnimalSound";
+import InstallButton from "@/components/organisms/AppShell/InstallButton";
 import useSettings from "@/hooks/useSettings";
 import useSpeech from "@/hooks/useSpeech";
 import { ANIMALS, CATEGORIES } from "@/lib/animals";
@@ -36,6 +37,7 @@ export default function AdultSettings() {
     <main className={styles.page} aria-busy={!ready}>
       <Button href={getLanguage(settings.language) ? `/${settings.language}` : "/"} variant="plain"><Icon name="back" /> Voltar ao jogo</Button>
       <h1>Área do adulto</h1>
+      <InstallButton />
 
       <section className={styles.block}>
         <h2>Durante o jogo</h2>

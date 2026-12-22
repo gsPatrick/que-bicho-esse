@@ -47,7 +47,7 @@ export default function AdultProgress() {
       {progress.judge === "jogo" && (
         <>
           <p className={styles.note}>O jogo escuta pelo microfone, dentro deste aparelho. A voz não é gravada nem enviada. Ele pode se enganar: quando a criança acertar e o jogo não perceber, toque em “Adulto”, perto do Próximo, para contar como certo.</p>
-          <Choice legend="Exigência" name="exigencia" value={ready && progress.strictness} onChange={(strictness) => choose({ strictness })} options={[["facil", "Fácil"], ["media", "Média"], ["alta", "Alta"]]} />
+          <Choice legend="Exigência" name="exigencia" value={ready && progress.strictness} onChange={(strictness) => choose({ strictness })} options={[["muitofacil", "Muito fácil"], ["facil", "Fácil"], ["media", "Média"], ["alta", "Alta"]]} />
         </>
       )}
       <Choice legend="Acertos para ganhar uma pena" name="meta" value={ready && progress.goal} onChange={setGoal} options={GOAL_SIZES.map((size) => [size, size])} />

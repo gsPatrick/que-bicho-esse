@@ -30,13 +30,14 @@ export default function useListening(languageId, enabled) {
   }, [languageId, enabled]);
 
   /** Devolve o que foi dito, ou null se nada deve ser avaliado. */
-  const start = useCallback(async () => {
+  const start = useCallback(async (secondChance) => {
     if (active.current) return null;
     const turn = { stop: new AbortController(), cancel: new AbortController() };
     active.current = turn;
     const result = await listen({
       languageId,
       grammar,
+      secondChance,
       stopSignal: turn.stop.signal,
       cancelSignal: turn.cancel.signal,
       onListening: () => setPhase("listening"),
@@ -48,7 +49,7 @@ export default function useListening(languageId, enabled) {
     if (result.status === "cancelled") return null;
     if (result.status === "denied") { setProblem("mic"); return null; }
     if (result.status === "failed") return { heard: [] };
-    return { heard: result.heard || [] };
+    return { heard: result.heard || [], guess: result.guess || [] };
   }, [languageId, grammar]);
 
   const stop = useCallback(() => active.current?.stop.abort(), []);
