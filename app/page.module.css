@@ -1,0 +1,2 @@
+.page { position: relative; display: grid; min-height: 100dvh; overflow: hidden; padding: max(12px, env(safe-area-inset-top)) var(--pad-right) max(20px, env(safe-area-inset-bottom)) var(--pad-left); }
+.page > .ground { position: absolute; inset: auto 0 0; height: 14vh; }

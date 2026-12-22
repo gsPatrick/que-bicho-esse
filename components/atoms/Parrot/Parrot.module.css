@@ -1,0 +1,30 @@
+/* Cada humor é uma pose. O papagaio só se mexe ao trocar de pose, uma vez, e fica parado. */
+.parrot { display: block; width: 100%; height: auto; overflow: visible; }
+.parrot g, .parrot path { transform-box: view-box; }
+.head { transform-origin: 82px 100px; transition: transform 300ms var(--soft-spring); }
+.crest { transform-origin: 74px 42px; transform: rotate(-10deg) scaleY(0.86); transition: transform 500ms var(--soft-spring); }
+.jaw { transform-origin: 104px 84px; transition: transform 230ms ease-in-out; }
+.wing { transform-origin: 66px 96px; transition: transform 600ms var(--glide), opacity 300ms ease; }
+.spread { transform-origin: 66px 104px; transform: rotate(-50deg) scale(0.2); opacity: 0; transition: transform 800ms var(--glide), opacity 260ms ease 300ms; }
+.flap { transform-origin: 66px 104px; transform: rotate(14deg); }
+.eyeOpen, .eyeSmile { transition: opacity 260ms ease; }
+.eyeSmile { opacity: 0; }
+
+[data-mood="listening"] .head { transform: rotate(-9deg); }
+[data-mood="listening"] .crest { transform: rotate(4deg) scaleY(1.12); }
+
+[data-mood="speaking"] .jaw { transform: translate(2px, 9px) rotate(26deg); }
+[data-mood="speaking"] .head { transform: rotate(-5deg); }
+[data-mood="speaking"] .crest { transform: scaleY(1); }
+
+[data-mood="happy"] .wing { transform: rotate(24deg); }
+[data-mood="happy"] .crest, [data-mood="celebrate"] .crest { transform: scaleY(1.05); }
+[data-mood="happy"] .eyeOpen, [data-mood="celebrate"] .eyeOpen { opacity: 0; }
+[data-mood="happy"] .eyeSmile, [data-mood="celebrate"] .eyeSmile { opacity: 1; }
+
+/* asas bem abertas, uma de cada lado */
+[data-mood="celebrate"] .wing, [data-mood="flying"] .wing { opacity: 0; }
+[data-mood="celebrate"] .spread, [data-mood="flying"] .spread { transform: none; opacity: 1; transition-delay: 0s; }
+[data-mood="flying"] .spread { transition: none; }
+[data-mood="flying"] .flap { animation: flap 560ms ease-in-out infinite; }
+@keyframes flap { 0%, 100% { transform: rotate(34deg); } 50% { transform: rotate(-30deg); } }

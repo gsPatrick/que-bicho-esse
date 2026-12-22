@@ -1,0 +1,12 @@
+/* Cada grupo é um lugar com a sua família de cores: a criança sabe onde está pela cor.
+   Use data-habitat="<id do grupo>" em qualquer elemento; os filhos herdam as variáveis.
+   --sky fundo, --far e --near camadas de papel. Botões e títulos usam sempre o verde e o amarelo do papagaio
+   (--accent, --sun..., em globals.css), iguais em todos os lugares. */
+:root, [data-habitat="todos"] { --sky: #fdeeb0; --far: #bcd98a; --near: #6fb072; }
+[data-habitat="fazenda"] { --sky: #fbe6b0; --far: #c5d38a; --near: #8db566; }
+[data-habitat="selva"] { --sky: #fbd2a2; --far: #eab765; --near: #cf9440; }
+[data-habitat="floresta"] { --sky: #cfe5cb; --far: #8fbb8c; --near: #4f8a60; }
+[data-habitat="aves"] { --sky: #b5dcf1; --far: #f4fafc; --near: #6fb0a0; }
+[data-habitat="mar"] { --sky: #cdeeee; --far: #7cc3c9; --near: #3a8fa3; }
+[data-habitat="repteis"] { --sky: #e6edb4; --far: #8cc7b4; --near: #7ea64a; }
+[data-habitat="insetos"] { --sky: #fbdcd6; --far: #b9d59c; --near: #7fb27a; }

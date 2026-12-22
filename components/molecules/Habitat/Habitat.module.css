@@ -1,0 +1,18 @@
+.sky { position: absolute; inset: 0; overflow: hidden; background: var(--sky); pointer-events: none; }
+.skyArt { position: absolute; top: 72px; right: 5%; width: clamp(72px, 11vw, 150px); }
+
+.ground { pointer-events: none; z-index: 0; }
+.soil { position: absolute; inset: 0; background: var(--near); }
+.far, .near { position: absolute; left: 0; width: 100%; max-width: none; height: 60px; bottom: calc(100% - 1px); filter: drop-shadow(0 -2px 3px rgb(32 56 58 / 0.14)); }
+.far { height: 130px; fill: var(--far); }
+.near { fill: var(--near); }
+.art > svg { width: 100%; height: auto; filter: drop-shadow(0 2px 3px rgb(32 56 58 / 0.2)); }
+.tall, .low { position: absolute; bottom: calc(100% + 6px); width: clamp(80px, 13vw, 190px); }
+.tall { left: calc(var(--bleed, 0px) + 2vw); }
+.low { bottom: calc(100% + 24px); right: calc(var(--bleed, 0px) + 2vw); }
+
+.drift { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.drift span { position: absolute; left: var(--x); top: var(--rest); width: var(--size); transform: rotate(var(--turn)); animation: fall 13s linear var(--wait) backwards; }
+.rise span { animation-name: float; }
+@keyframes fall { 0% { opacity: 0; transform: translate(-20px, -60vh) rotate(calc(var(--turn) - 70deg)); } 15% { opacity: 1; } 50% { transform: translate(24px, -28vh) rotate(calc(var(--turn) - 20deg)); } }
+@keyframes float { 0% { opacity: 0; transform: translate(14px, 60vh); } 15% { opacity: 1; } 50% { transform: translate(-16px, 28vh); } }

@@ -1,0 +1,12 @@
+.slot { container-type: inline-size; text-align: center; }
+/* sempre duas linhas de altura: nomes como "Southern lapwing" quebram sem empurrar os botões */
+.main { position: relative; display: flex; align-items: center; justify-content: center; min-height: calc(var(--text-name) * 1.9); }
+/* a palavra mais comprida (--letters) sempre cabe inteira na largura */
+.name { color: var(--accent); font-size: min(var(--text-name), calc(100cqi / (var(--letters) * 0.66))); font-weight: 700; line-height: 1.1; }
+.upper { text-transform: uppercase; font-size: min(calc(var(--text-name) * 0.82), calc(100cqi / (var(--letters) * 0.76))); }
+.word { display: inline-block; white-space: nowrap; }
+.letter { display: inline-block; animation: arrive 460ms var(--soft-spring) both; animation-delay: calc(var(--order) * 55ms); }
+.support { min-height: 1.4em; font-size: 1.375rem; line-height: 1.4; color: var(--color-muted); }
+.question { font-size: clamp(1.5rem, 2.6vw, 2.125rem); color: var(--color-muted); animation: appear 300ms ease both; }
+@keyframes arrive { from { opacity: 0; transform: translateY(0.35em) scale(0.8); } to { opacity: 1; transform: none; } }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }

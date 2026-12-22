@@ -1,0 +1,31 @@
+import { Andika, Bagel_Fat_One } from "next/font/google";
+import "./globals.css";
+import "./habitats.css";
+
+// Andika foi desenhada para quem está aprendendo a ler: "a" e "g" simples,
+// letras parecidas (b/d, l/I) bem diferentes. O Next baixa e hospeda localmente.
+const andika = Andika({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-andika" });
+// Só para títulos: gordinha, como letra recortada em papel.
+const title = Bagel_Fat_One({ subsets: ["latin"], weight: "400", variable: "--font-title" });
+
+export const metadata = {
+  title: "Que bicho é esse?",
+  description: "Jogo calmo para ver, ouvir e falar o nome dos animais.",
+};
+
+export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#fdeeb0" };
+
+// Antes da primeira pintura: quem desligou as animações não vê nem a primeira.
+// E a abertura do papagaio é ligada aqui: toda vez que o app abre do zero em "/", nunca ao voltar por dentro do jogo.
+const motionScript = `try{var d=document.documentElement.dataset;if(JSON.parse(localStorage.getItem("que-bicho-e-esse")||"{}").animations===false)d.motion="off";else if(location.pathname==="/"&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.opening="play"}catch(e){}`;
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="pt-BR" className={`${andika.variable} ${title.variable}`} suppressHydrationWarning>
+      <body>
+        <script dangerouslySetInnerHTML={{ __html: motionScript }} />
+        {children}
+      </body>
+    </html>
+  );
+}

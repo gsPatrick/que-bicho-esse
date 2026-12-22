@@ -1,0 +1,40 @@
+/* Alvo mínimo de 64px: confortável para coordenação motora em desenvolvimento.
+   A borda grossa (::before) fica parada; só a face desce, então o botão não sai do lugar. */
+.button { position: relative; display: inline-grid; min-height: 64px; margin-bottom: var(--press-depth); border-radius: var(--radius-control); isolation: isolate; user-select: none; -webkit-user-select: none; }
+.button::before { content: ""; position: absolute; z-index: -1; inset: var(--press-depth) 0 calc(-1 * var(--press-depth)); border-radius: inherit; background: var(--edge); }
+.face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 8px 22px;
+  border-radius: inherit;
+  background: var(--color-surface);
+  font-size: var(--text-button);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  transition: transform 320ms var(--soft-spring);
+}
+.button:active .face { transform: translateY(calc(var(--press-depth) - 1px)); transition-duration: 60ms; background: var(--tint); }
+
+.primary::before { background: var(--accent-dark); }
+.primary .face, .primary:active .face { background: var(--accent); color: #fff; }
+
+.sunny::before { background: var(--sun-dark); }
+.sunny .face, .sunny:active .face { background: var(--sun); color: var(--accent-dark); }
+
+.plain .face { padding-inline: 16px; font-size: var(--text-body); }
+
+@media (hover: hover) {
+  .button:hover .face { background: var(--tint); }
+  .primary:hover .face { background: var(--accent); }
+  .sunny:hover .face { background: var(--sun); }
+}
+
+/* Ondas do som: duas, lentas, coladas no botão. Só existem enquanto o som toca. */
+.rippling::after, .rippling .face::after { content: ""; position: absolute; z-index: -2; inset: 0 0 calc(-1 * var(--press-depth)); border: 4px solid var(--accent); border-radius: inherit; opacity: 0; animation: ripple 2.8s ease-out infinite; }
+.rippling .face::after { z-index: 1; inset: 0; border-width: 3px; animation-name: glow; pointer-events: none; }
+@keyframes ripple { 0% { opacity: 0; transform: none; } 25% { opacity: 0.55; } 100% { opacity: 0; transform: scale(1.05, 1.24); } }
+@keyframes glow { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+.button:disabled { visibility: hidden; }

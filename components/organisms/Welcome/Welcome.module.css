@@ -1,0 +1,33 @@
+.welcome { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(8px, 2.6vh, 32px); }
+.hello { display: flex; align-items: flex-start; gap: 24px; }
+.perch { --bird: clamp(84px, 17vh, 160px); position: relative; z-index: 1; width: var(--bird); flex-shrink: 0; }
+.branch { position: absolute; left: -45%; top: 77%; width: 190%; max-width: none; }
+.parrot { position: relative; width: 100%; border-radius: 40px; transition: transform 320ms var(--soft-spring); }
+.parrot:active { transform: scale(0.96); }
+.across, .down { display: block; }
+.bubble { position: relative; z-index: 2; display: grid; padding: 12px 20px; background: var(--color-surface); border-radius: 24px; box-shadow: var(--paper-shadow); font-size: clamp(1.125rem, 2.6vw, 1.625rem); font-weight: 700; line-height: 1.35; transform-origin: left bottom; }
+.bubble::before { content: ""; position: absolute; left: -12px; bottom: 14px; border: solid transparent; border-width: 4px 16px 14px 0; border-right-color: var(--color-surface); }
+.title { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); color: var(--accent); font-weight: 400; font-size: var(--text-title); line-height: 1.15; text-align: center; }
+.english { font-size: 0.62em; }
+.languages { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 3vw, 36px); width: min(100%, 860px); }
+
+/* Abertura (tempos em Welcome.js). O papagaio aparece grande no meio da tela; no fim ele encolhe
+   até o lugar definitivo e as bandeiras entram. Antes de o React ligar a cena, só o céu aparece. */
+:global([data-opening="play"]) .welcome { pointer-events: none; }
+:global([data-opening="play"]) .perch { transform: translate(130px, 27vh) scale(2.05); }
+:global([data-opening="play"]) .bubble, :global([data-opening="play"]) .title, :global([data-opening="play"]) .languages { opacity: 0; }
+:global([data-opening="play"]) .welcome:not([data-phase]) .parrot { opacity: 0; }
+
+.welcome[data-phase="fly"] .across { animation: across 2240ms cubic-bezier(0.25, 0.35, 0.6, 1) both; }
+.welcome[data-phase="fly"] .down { animation: down 2240ms ease-in-out both; }
+.welcome[data-phase="land"] .down { animation: settle 600ms ease-in-out both; }
+:global([data-opening="play"]) .welcome[data-phase="talk"] .bubble, :global([data-opening="play"]) .welcome[data-phase="flags"] .bubble { opacity: 1; }
+.welcome[data-phase="talk"] .bubble { animation: say 500ms var(--soft-spring) both; }
+:global([data-opening="play"]) .welcome[data-phase="flags"] .perch { transform: none; transition: transform 1000ms cubic-bezier(0.45, 0, 0.2, 1); }
+:global([data-opening="play"]) .welcome[data-phase="flags"] .title, :global([data-opening="play"]) .welcome[data-phase="flags"] .languages { opacity: 1; animation: show 800ms var(--glide) 250ms both; }
+
+@keyframes across { from { transform: translateX(-34vw); } to { transform: none; } }
+@keyframes down { 0% { transform: translateY(-13vh) rotate(10deg); } 45% { transform: translateY(2vh) rotate(4deg); } 80% { transform: translateY(-3vh) rotate(-6deg); } 100% { transform: none; } }
+@keyframes settle { 40% { transform: translateY(3px) scale(1.02, 0.97); } }
+@keyframes say { from { opacity: 0; transform: scale(0.7); } to { opacity: 1; transform: none; } }
+@keyframes show { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }

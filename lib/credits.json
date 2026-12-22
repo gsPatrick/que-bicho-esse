@@ -1,0 +1,1106 @@
+{
+ "gato": {
+  "photo": {
+   "by": "(c) Von.grzanka, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129658776/large.jpg"
+  },
+  "sound": {
+   "by": "sazman",
+   "lic": "CC-BY",
+   "url": "http://www.freesound.org/people/sazman/sounds/34094/"
+  }
+ },
+ "porco": {
+  "photo": {
+   "by": "(c) Rictor Norton  & David Allen, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267632608/large.jpg"
+  },
+  "sound": {
+   "by": "YleArkisto",
+   "lic": "CC-BY",
+   "url": "http://www.freesound.org/people/YleArkisto/sounds/253084/"
+  }
+ },
+ "cachorro": {
+  "photo": {
+   "by": "(c) Марина Горбунова-Ëлкина, some rights reserved (CC BY-NC), uploaded by Марина Горбунова-Ëлкина",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117465253/large.jpg"
+  },
+  "sound": {
+   "by": "ronfont",
+   "lic": "CC-BY",
+   "url": "http://www.freesound.org/people/ronfont/sounds/30344/"
+  }
+ },
+ "vaca": {
+  "photo": {
+   "by": "(c) Verum, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273302691/large.jpg"
+  },
+  "sound": {
+   "by": "(c) parker_ensminger, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/152306081"
+  }
+ },
+ "ovelha": {
+  "photo": {
+   "by": "(c) Christopher Stephens, some rights reserved (CC BY-SA), uploaded by Christopher Stephens",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632127459/large.jpg"
+  },
+  "sound": {
+   "by": "(c) trupp_friedrichshain, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/376473380"
+  }
+ },
+ "cavalo": {
+  "photo": {
+   "by": "(c) copper, some rights reserved (CC BY-NC), uploaded by copper",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23672580/large.jpeg"
+  },
+  "sound": {
+   "by": "Hü.",
+   "lic": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Wiehern.ogg"
+  }
+ },
+ "burro": {
+  "photo": {
+   "by": "(c) Angela Marie, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266668199/large.jpg"
+  },
+  "sound": {
+   "by": "(c) mswelsberg2c, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/165858743"
+  }
+ },
+ "cabra": {
+  "photo": {
+   "by": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6035700/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Enrique Flores García, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/137365451"
+  }
+ },
+ "tigre": {
+  "photo": {
+   "by": "(c) omveerchoudhary, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13207883/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Cristal Llanos, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/276306996"
+  }
+ },
+ "pato": {
+  "photo": {
+   "by": "(c) Mark Peck, some rights reserved (CC BY-NC-SA)",
+   "lic": "cc-by-nc-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94435436/large.jpg"
+  },
+  "sound": {
+   "by": "(c) S. Stanfield, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/126764015"
+  }
+ },
+ "leao": {
+  "photo": {
+   "by": "(c) Allan Hopkins, some rights reserved (CC BY-NC-ND)",
+   "lic": "cc-by-nc-nd",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9218207/large.jpg"
+  },
+  "sound": {
+   "by": "(c) congonaturalist, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/79675247"
+  }
+ },
+ "peru": {
+  "photo": {
+   "by": "(c) Matt K, some rights reserved (CC BY-NC), uploaded by Matt K",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31353610/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Stephen B. Brown, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/188436756"
+  }
+ },
+ "galinha": {
+  "photo": {
+   "by": "(c) Rachel Stringham, some rights reserved (CC BY), uploaded by Rachel Stringham",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117887994/large.jpeg"
+  },
+  "sound": {
+   "by": "Grigore",
+   "lic": "CC-BY",
+   "url": "http://www.freesound.org/people/Grigore/sounds/127109/"
+  }
+ },
+ "elefante": {
+  "photo": {
+   "by": "(c) eslone, some rights reserved (CC BY-NC), uploaded by eslone",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25191638/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Tuoichen, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/48825579"
+  }
+ },
+ "chimpanze": {
+  "photo": {
+   "by": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13592027/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/250108651"
+  }
+ },
+ "urso": {
+  "photo": {
+   "by": "(c) Rino, some rights reserved (CC BY-NC), uploaded by Rino",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76654363/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Joanne Siderius, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/190810862"
+  }
+ },
+ "hiena": {
+  "photo": {
+   "by": "(c) Liaka ac, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607418898/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Jérémy Calvo, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/317555719"
+  }
+ },
+ "gorila": {
+  "photo": {
+   "by": "(c) Royle Safaris, some rights reserved (CC BY-NC), uploaded by Royle Safaris",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345500362/large.jpg"
+  },
+  "sound": {
+   "by": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/78206692"
+  }
+ },
+ "bugio": {
+  "photo": {
+   "by": "(c) Juliano Marques, some rights reserved (CC BY-NC), uploaded by Juliano Marques",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64654556/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Cornelio Chablé, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/177843986"
+  }
+ },
+ "raposa": {
+  "photo": {
+   "by": "(c) Joanne Muis Redwood, some rights reserved (CC BY-NC), uploaded by Joanne Muis Redwood",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6568074/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Mutt and Marrow, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/419393432"
+  }
+ },
+ "lobo": {
+  "photo": {
+   "by": "(c) Brian Starzomski, some rights reserved (CC BY-NC), uploaded by Brian Starzomski",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43410580/large.jpg"
+  },
+  "sound": {
+   "by": "autoria na página do arquivo",
+   "lic": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg"
+  }
+ },
+ "zebra": {
+  "photo": {
+   "by": "(c) ispylifers, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159452856/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) ivansmirnov, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/418449847"
+  }
+ },
+ "ganso": {
+  "photo": {
+   "by": "(c) bitsnbirds, some rights reserved (CC BY), uploaded by bitsnbirds",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206341518/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Laura Clark, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/146071740"
+  }
+ },
+ "galo": {
+  "photo": {
+   "by": "(c) Roman Prokhorov, some rights reserved (CC BY-NC), uploaded by Roman Prokhorov",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612142781/large.jpg"
+  },
+  "sound": {
+   "by": "dobroide",
+   "lic": "CC-BY",
+   "url": "http://www.freesound.org/people/dobroide/sounds/39923/"
+  }
+ },
+ "guaxinim": {
+  "photo": {
+   "by": "(c) Kat Halsey, some rights reserved (CC BY-NC), uploaded by Kat Halsey",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290431922/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) keely617, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/337397806"
+  }
+ },
+ "morcego": {
+  "photo": {
+   "by": "(c) Wayne Deeker, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7018109/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Lava, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/200040351"
+  }
+ },
+ "bisao": {
+  "photo": {
+   "by": "(c) Sean Brady, some rights reserved (CC BY-NC-ND)",
+   "lic": "cc-by-nc-nd",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7642/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Cody Stricker, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/392647177"
+  }
+ },
+ "onca": {
+  "photo": {
+   "by": "(c) Charles J. Sharp\n, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352611624/large.jpg"
+  },
+  "sound": {
+   "by": "(c) sea-kangaroo, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/229182043"
+  }
+ },
+ "hipopotamo": {
+  "photo": {
+   "by": "(c) mikeloomis, some rights reserved (CC BY-NC), uploaded by mikeloomis",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29749333/large.jpg"
+  },
+  "sound": {
+   "by": "(c) currowar, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/236118182"
+  }
+ },
+ "capivara": {
+  "photo": {
+   "by": "(c) Carlos Sanchez, some rights reserved (CC BY-NC), uploaded by Carlos Sanchez",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91546944/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Malena Maroli, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/399708700"
+  }
+ },
+ "aguia": {
+  "photo": {
+   "by": "(c) Yinan Li, some rights reserved (CC BY-NC), uploaded by Yinan Li",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609326180/large.jpg"
+  },
+  "sound": {
+   "by": "(c) kairune, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/366165731"
+  }
+ },
+ "coala": {
+  "photo": {
+   "by": "(c) toohey-forest-wildlife, some rights reserved (CC BY-NC), uploaded by toohey-forest-wildlife",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57254647/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Graeme, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/199268696"
+  }
+ },
+ "veado": {
+  "photo": {
+   "by": "(c) Jon J. Laysell, some rights reserved (CC BY-NC), uploaded by Jon J. Laysell",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25186445/large.jpg"
+  },
+  "sound": {
+   "by": "(c) andrew_skotnicki, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/138361274"
+  }
+ },
+ "coruja": {
+  "photo": {
+   "by": "(c) David Yeager, some rights reserved (CC BY-NC), uploaded by David Yeager",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359094470/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Allan MacMillan, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/214514218"
+  }
+ },
+ "papagaio": {
+  "photo": {
+   "by": "(c) anapaula2222, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238942840/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Cajá-manga, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/412444145"
+  }
+ },
+ "arara": {
+  "photo": {
+   "by": "(c) Alexis Deniz M, some rights reserved (CC BY-NC), uploaded by Alexis Deniz M",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104183613/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Eric Fischer Rempe, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/330880750"
+  }
+ },
+ "bemtevi": {
+  "photo": {
+   "by": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1766279/large.jpg"
+  },
+  "sound": {
+   "by": "(c) José Gabriel Sodré, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/413055343"
+  }
+ },
+ "cuco": {
+  "photo": {
+   "by": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393826932/large.jpg"
+  },
+  "sound": {
+   "by": "(c) anuk2001, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/288550977"
+  }
+ },
+ "esquilo": {
+  "photo": {
+   "by": "(c) Blondinrikard Fröberg, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178305326/large.jpg"
+  },
+  "sound": {
+   "by": "(c) xiaopt, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/90544559"
+  }
+ },
+ "tucano": {
+  "photo": {
+   "by": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63281117/large.jpg"
+  },
+  "sound": {
+   "by": "(c) José Gabriel Sodré, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/413049381"
+  }
+ },
+ "gaivota": {
+  "photo": {
+   "by": "(c) Andrew Thompson, some rights reserved (CC BY-NC), uploaded by Andrew Thompson",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198439202/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Chalon Boesel, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/260007301"
+  }
+ },
+ "pombo": {
+  "photo": {
+   "by": "(c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466776975/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Misha Zitser, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/393356385"
+  }
+ },
+ "pinguim": {
+  "photo": {
+   "by": "(c) René Hodges, some rights reserved (CC BY-NC), uploaded by René Hodges",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68384904/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/378392423"
+  }
+ },
+ "sabia": {
+  "photo": {
+   "by": "(c) Nigel Voaden, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507197/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Eduardo Luis Beltrocco, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/144981865"
+  }
+ },
+ "baleia": {
+  "photo": {
+   "by": "(c) Wayne and Pam Osborn, some rights reserved (CC BY-NC), uploaded by Wayne and Pam Osborn",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254499834/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Paritosh A, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/61132817"
+  }
+ },
+ "corvo": {
+  "photo": {
+   "by": "(c) Tim Healy, some rights reserved (CC BY-NC), uploaded by Tim Healy",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651411222/large.jpg"
+  },
+  "sound": {
+   "by": "Q.K.",
+   "lic": "CC0",
+   "url": "http://www.freesound.org/people/Q.K./sounds/56233/"
+  }
+ },
+ "beijaflor": {
+  "photo": {
+   "by": "(c) Charles Boufleur, some rights reserved (CC BY-NC), uploaded by Charles Boufleur",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544215031/large.jpg"
+  },
+  "sound": {
+   "by": "(c) José Gabriel Sodré, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/413055080"
+  }
+ },
+ "picapau": {
+  "photo": {
+   "by": "(c) angel_castillo_birdingtours, some rights reserved (CC BY-NC), uploaded by angel_castillo_birdingtours",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31343700/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Miguel A. Paixão, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/291604838"
+  }
+ },
+ "queroquero": {
+  "photo": {
+   "by": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC), uploaded by Vitor C. Dias Gonçalves",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563410180/large.jpg"
+  },
+  "sound": {
+   "by": "(c) José Gabriel Sodré, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/401643255"
+  }
+ },
+ "leaomarinho": {
+  "photo": {
+   "by": "(c) Ruben Undheim, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113737457/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Cameron Lee, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/308909662"
+  }
+ },
+ "perereca": {
+  "photo": {
+   "by": "(c) Alfredo Sabaliauskas, some rights reserved (CC BY-NC), uploaded by Alfredo Sabaliauskas",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343078871/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Natan Périco, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/136979897"
+  }
+ },
+ "flamingo": {
+  "photo": {
+   "by": "(c) Pierre-Marie Epiney, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346681268/large.jpg"
+  },
+  "sound": {
+   "by": "(c) ervin_allushi, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/149390921"
+  }
+ },
+ "avestruz": {
+  "photo": {
+   "by": "(c) Alex, some rights reserved (CC BY-NC), uploaded by Alex",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28996791/large.jpg"
+  },
+  "sound": {
+   "by": "(c) bukva14, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/257238699"
+  }
+ },
+ "foca": {
+  "photo": {
+   "by": "(c) dagamb, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25005899/large.jpg"
+  },
+  "sound": {
+   "by": "Veljo Runnel (CC BY-NC 4.0)",
+   "lic": "cc-by-nc",
+   "url": "https://app.plutof.ut.ee/filerepository/view/697842"
+  }
+ },
+ "jacare": {
+  "photo": {
+   "by": "(c) Josiah Smith, some rights reserved (CC BY-NC), uploaded by Josiah Smith",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482931168/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Paul Marvin, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/306053866"
+  }
+ },
+ "abelha": {
+  "photo": {
+   "by": "(c) jim, some rights reserved (CC BY-NC), uploaded by jim",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390890505/large.jpg"
+  },
+  "sound": {
+   "by": "(c) E. A., some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/260507173"
+  }
+ },
+ "sapo": {
+  "photo": {
+   "by": "(c) Luis Felipe Mayorga, some rights reserved (CC BY-NC), uploaded by Luis Felipe Mayorga",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5518079/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Chris Harrison, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/6832635"
+  }
+ },
+ "cascavel": {
+  "photo": {
+   "by": "(c) pablosanluis, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255049640/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) roy pilcher, alguns direitos reservados (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/56784095"
+  }
+ },
+ "cigarra": {
+  "photo": {
+   "by": "(c) Steve Kerr, some rights reserved (CC BY), uploaded by Steve Kerr",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1225262/large."
+  },
+  "sound": {
+   "by": "(c) amcuervo, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/36965308"
+  }
+ },
+ "grilo": {
+  "photo": {
+   "by": "(c) Ryszard, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157317382/large.jpg"
+  },
+  "sound": {
+   "by": "(c) joanacroft, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/87101081"
+  }
+ },
+ "mosca": {
+  "photo": {
+   "by": "no rights reserved, uploaded by Richard Fuller",
+   "lic": "cc0",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79611144/large.jpeg"
+  },
+  "sound": {
+   "by": "galeku",
+   "lic": "CC0",
+   "url": "http://www.freesound.org/people/galeku/sounds/46938/"
+  }
+ },
+ "lagartixa": {
+  "photo": {
+   "by": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104000974/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) dekdina85, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/104463570"
+  }
+ },
+ "orca": {
+  "photo": {
+   "by": "(c) Sherry Kirkvold, some rights reserved (CC BY-NC), uploaded by Sherry Kirkvold",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223550594/large.jpg"
+  },
+  "sound": {
+   "by": "no rights reserved",
+   "lic": "cc0",
+   "url": "https://www.inaturalist.org/observations/163442616"
+  }
+ },
+ "joaodebarro": {
+  "photo": {
+   "by": "(c) Sergey Pisarevskiy, some rights reserved (CC BY-NC-SA)",
+   "lic": "cc-by-nc-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182076047/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Vieno Rosa Pinto, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/328965160"
+  }
+ },
+ "mosquito": {
+  "photo": {
+   "by": "no rights reserved, uploaded by Jesse Rorabaugh",
+   "lic": "cc0",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27141865/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Andrew Creese, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/288465889"
+  }
+ },
+ "seriema": {
+  "photo": {
+   "by": "(c) Uwe Mueller-Doblies, some rights reserved (CC BY-NC-ND), uploaded by Uwe Mueller-Doblies",
+   "lic": "cc-by-nc-nd",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257892453/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Simón Pla García, algunos derechos reservados (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/246328809"
+  }
+ },
+ "pintinho": {
+  "photo": {
+   "by": "CarbonNYC [in SF!]",
+   "lic": "by 2.0",
+   "url": "https://www.flickr.com/photos/15923063@N00/6944662248"
+  },
+  "sound": {
+   "by": "(c) songbird82894, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://www.inaturalist.org/observations/220980649"
+  }
+ },
+ "porquinho": {
+  "photo": {
+   "by": "(c) Kacper Aleksander, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322297295/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Jane Liu, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/133955984"
+  }
+ },
+ "galinhadangola": {
+  "photo": {
+   "by": "(c) Darren Obbard, some rights reserved (CC BY), uploaded by Darren Obbard",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563684147/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Daniel Correia, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/303078708"
+  }
+ },
+ "micoleao": {
+  "photo": {
+   "by": "(c) Giverny, some rights reserved (CC BY-NC), uploaded by Giverny",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4910030/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/419862292"
+  }
+ },
+ "macacoprego": {
+  "photo": {
+   "by": "(c) Márcio Motta, some rights reserved (CC BY-NC-ND)",
+   "lic": "cc-by-nc-nd",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101681/large.jpg"
+  },
+  "sound": {
+   "by": "no rights reserved",
+   "lic": "cc0",
+   "url": "https://www.inaturalist.org/observations/144102737"
+  }
+ },
+ "gibao": {
+  "photo": {
+   "by": "(c) Ladislav Král, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265476979/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Tom Brooks, some rights reserved (CC BY-NC-SA)",
+   "lic": "cc-by-nc-sa",
+   "url": "https://www.inaturalist.org/observations/141861897"
+  }
+ },
+ "babuino": {
+  "photo": {
+   "by": "(c) David Torres, some rights reserved (CC BY-NC), uploaded by David Torres",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358065075/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA)",
+   "lic": "cc-by-nc-sa",
+   "url": "https://www.inaturalist.org/observations/19945246"
+  }
+ },
+ "periquito": {
+  "photo": {
+   "by": "(c) Sandy Horne, some rights reserved (CC BY-NC), uploaded by Sandy Horne",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250803004/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Alexis Salazar, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/158888878"
+  }
+ },
+ "calopsita": {
+  "photo": {
+   "by": "(c) Steve Murray, some rights reserved (CC BY-NC), uploaded by Steve Murray",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260517157/large.jpg"
+  },
+  "sound": {
+   "by": "(c) zirac, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/322146280"
+  }
+ },
+ "canario": {
+  "photo": {
+   "by": "(c) Juan Emilio, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556203170/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Robert Martin, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/198798744"
+  }
+ },
+ "cardeal": {
+  "photo": {
+   "by": "(c) Francisco Gambino, some rights reserved (CC BY-NC), uploaded by Francisco Gambino",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359022063/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Letícia Baccarin, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/197799237"
+  }
+ },
+ "gralhaazul": {
+  "photo": {
+   "by": "(c) Carlos Moura, some rights reserved (CC BY-NC), uploaded by Carlos Moura",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151597774/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Jonas Franke Raupp, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/286008474"
+  }
+ },
+ "maritaca": {
+  "photo": {
+   "by": "(c) Martin Arregui, some rights reserved (CC BY-NC), uploaded by Martin Arregui",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140944589/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) José Gabriel Sodré, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/417724489"
+  }
+ },
+ "saracura": {
+  "photo": {
+   "by": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230656770/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) katiuska19, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/375634065"
+  }
+ },
+ "araponga": {
+  "photo": {
+   "by": "(c) gian_battista, some rights reserved (CC BY-NC), uploaded by gian_battista",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646569224/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Liu Idárraga Orozco, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/193038425"
+  }
+ },
+ "andorinha": {
+  "photo": {
+   "by": "(c) Donald Davesne, some rights reserved (CC BY), uploaded by Donald Davesne",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635249690/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Phil Kahler, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/92060784"
+  }
+ },
+ "gaviao": {
+  "photo": {
+   "by": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
+   "lic": "cc-by-sa",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14667/large.jpg"
+  },
+  "sound": {
+   "by": "(c) bird0, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/419112243"
+  }
+ },
+ "pardal": {
+  "photo": {
+   "by": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136543105/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) butterfly546, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/69148355"
+  }
+ },
+ "cacatua": {
+  "photo": {
+   "by": "(c) Blake Holloway, some rights reserved (CC BY-NC-ND), uploaded by Blake Holloway",
+   "lic": "cc-by-nc-nd",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713025595/large.jpg"
+  },
+  "sound": {
+   "by": "(c) rangerpuffin, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/190726466"
+  }
+ },
+ "kookaburra": {
+  "photo": {
+   "by": "(c) Jack Morgan, some rights reserved (CC BY-NC), uploaded by Jack Morgan",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73510016/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) yackjoeyscoutsyellow1, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/142732246"
+  }
+ },
+ "curicaca": {
+  "photo": {
+   "by": "(c) Conrado Pável de Oliveira, some rights reserved (CC BY), uploaded by Conrado Pável de Oliveira",
+   "lic": "cc-by",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218867631/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) Gustavo souza, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/176079939"
+  }
+ },
+ "cisne": {
+  "photo": {
+   "by": "(c) Bird Explorers, some rights reserved (CC BY-NC), uploaded by Bird Explorers",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61003700/large.jpeg"
+  },
+  "sound": {
+   "by": "(c) nicandra711ph, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/336071889"
+  }
+ },
+ "martimpescador": {
+  "photo": {
+   "by": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734984735/large.jpg"
+  },
+  "sound": {
+   "by": "(c) manequinho, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/315862380"
+  }
+ },
+ "ticotico": {
+  "photo": {
+   "by": "(c) Sebastián Lescano, some rights reserved (CC BY-NC), uploaded by Sebastián Lescano",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46565554/large.jpg"
+  },
+  "sound": {
+   "by": "(c) Anima Motrix, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://www.inaturalist.org/observations/65818218"
+  }
+ },
+ "ratouro": {
+  "photo": {
+   "by": "(c) bubbacho, some rights reserved (CC BY-NC)",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4654051/large.jpg"
+  },
+  "sound": {
+   "by": "(c) familiarjumpingspider, some rights reserved (CC BY)",
+   "lic": "cc-by",
+   "url": "https://www.inaturalist.org/observations/349128529"
+  }
+ },
+ "golfinho": {
+  "photo": {
+   "by": "(c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec",
+   "lic": "cc-by-nc",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611231392/large.jpg"
+  },
+  "sound": {
+   "by": "Felix Blume",
+   "lic": "cc0",
+   "url": "https://commons.wikimedia.org/wiki/File:161691_felixblume_dolphin-screaming-underwater-in-caribbean-sea-mexico.wav"
+  }
+ }
+}

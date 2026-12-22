@@ -1,0 +1,8 @@
+.sticker { display: flex; flex-direction: column; gap: 6px; width: 100%; text-align: center; border-radius: var(--radius-control); }
+/* borda branca de papel, como figurinha recortada */
+.paper { position: relative; display: block; padding: 6px; background: #fff; border-radius: var(--radius-control); box-shadow: 0 0 0 1px var(--color-line), 0 2px 6px rgb(29 52 54 / 0.12); }
+.photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: calc(var(--radius-control) - 6px); background: var(--tint); }
+.name { font-size: var(--text-small); font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
+.playing { position: absolute; right: 10px; bottom: 10px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: #fff; }
+.sticker[aria-pressed="true"] .paper { box-shadow: 0 0 0 4px var(--accent); }
+.place { display: block; width: 100%; padding-bottom: 100%; background: var(--tint); border-radius: var(--radius-control); }

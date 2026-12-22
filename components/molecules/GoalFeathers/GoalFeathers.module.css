@@ -1,0 +1,2 @@
+.goal { display: flex; flex: 1; justify-content: center; min-width: 0; gap: clamp(2px, 1vw, 8px); padding: 6px clamp(6px, 1.5vw, 14px); margin-inline: 8px; background: var(--color-surface); border-radius: 16px; max-width: max-content; }
+.slot { flex: 0 1 22px; width: 22px; min-width: 0; height: 36px; }

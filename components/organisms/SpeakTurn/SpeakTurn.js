@@ -1,0 +1,169 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import Button from "@/components/atoms/Button/Button";
+import Icon from "@/components/atoms/Icon/Icon";
+import NameReveal from "@/components/molecules/NameReveal/NameReveal";
+import useListening from "@/hooks/useListening";
+import { cannotHear, judgeSpeech } from "@/lib/judgeSpeech";
+import { TEXT } from "@/lib/i18n";
+import { SPEAK_TEXT } from "@/lib/speakText";
+import styles from "./SpeakTurn.module.css";
+
+const DOUBLE_TAP = 600; // ms
+
+/**
+ * Painel de um animal no modo Falar. Monte com key={animal.id}: sair do animal fecha o microfone.
+ * `round` vem de useSpeakRound; `sound` e `speech` são os mesmos do modo Explorar.
+ * onMicChange avisa quando o microfone abre e fecha, para o papagaio escutar.
+ */
+export default function SpeakTurn({ animal, languageId, settings, sound, speech, round, onMicChange, hasBack, onBack, onNext }) {
+  const t = SPEAK_TEXT[languageId];
+  const name = animal.name[languageId];
+  const status = round.statusOf(animal.id);
+  const [helped, setHelped] = useState(false);
+  const [unheard, setUnheard] = useState(false);
+  const steps = useRef(null);
+  const lastTry = useRef(-DOUBLE_TAP);
+  const wasDone = useRef(status === "done");
+
+  const wordless = cannotHear(animal, languageId);
+  const wantsGame = round.judge === "jogo" && !wordless;
+  const mic = useListening(languageId, wantsGame);
+  const gameJudges = wantsGame && !mic.problem;
+  const busy = mic.phase === "listening" || mic.phase === "checking";
+
+  const done = status === "done";
+  const together = status === "together";
+  const revealed = helped || together || done;
+  const isPlaying = sound.playing === animal.sound;
+  const praise = t.praise[Math.max(0, round.earned.indexOf(animal.id)) % t.praise.length];
+
+  const reason = (wordless && t.noWord) || (mic.problem === "mic" && t.noMic) || (mic.problem === "engine" && t.noEngine);
+  let hint = "";
+  if (!done && !busy) {
+    if (unheard) hint = t.unheard;
+    else if (together) hint = gameJudges ? t.notYet : t.together;
+    else if (round.judge === "jogo" && reason) hint = reason;
+    else if (helped) hint = t.prompt;
+  }
+
+  useEffect(() => {
+    onMicChange(busy);
+    return () => onMicChange(false);
+  }, [busy, onMicChange]);
+
+  // os botões de avaliar saem da tela: o foco do teclado segue para "Próximo"
+  useEffect(() => {
+    if (done && !wasDone.current) steps.current?.querySelector("[data-next]")?.focus();
+    wasDone.current = done;
+  }, [done]);
+
+  function sayName() {
+    mic.cancel();
+    sound.stop();
+    speech.speak(name);
+  }
+
+  function showName() {
+    setHelped(true);
+    if (settings.speakName) sayName();
+  }
+
+  function toggleSound() {
+    mic.cancel();
+    speech.hush();
+    if (isPlaying) sound.stop();
+    else sound.play(animal.sound);
+  }
+
+  function accept(byAdult) {
+    mic.cancel();
+    setUnheard(false);
+    round.markCorrect(animal.id, byAdult);
+    if (settings.speakName) sayName();
+  }
+
+  // um toque duplo sem querer não vira duas tentativas
+  function adultTryAgain(event) {
+    if (event.timeStamp - lastTry.current < DOUBLE_TAP) return;
+    lastTry.current = event.timeStamp;
+    tryAgain();
+  }
+
+  function tryAgain() {
+    setUnheard(false);
+    round.markAgain(animal.id);
+    sayName();
+  }
+
+  async function speakNow() {
+    // o microfone nunca abre com o som ou a voz do jogo tocando
+    sound.stop();
+    speech.hush();
+    setUnheard(false);
+    const result = await mic.start();
+    if (!result) return;
+    const verdict = judgeSpeech({ heard: result.heard, animal, languageId, strictness: round.strictness });
+    if (verdict === "right") accept(false);
+    else if (verdict === "notYet") tryAgain();
+    else setUnheard(true);
+  }
+
+  const micText = { loading: t.loading, idle: t.speak, listening: t.listening, checking: t.checking }[mic.phase];
+
+  return (
+    <>
+      <div className={styles.sign}>
+        <NameReveal
+          question={t.prompt}
+          name={name}
+          support={languageId === "en" && settings.showPortuguese ? animal.name.pt : null}
+          revealed={revealed}
+          uppercase={settings.uppercase}
+        />
+        <p role="status" className={styles.hint}>{hint}</p>
+      </div>
+
+      {/* Lugares fixos: som, resposta, nome. Microfone, botões do adulto e elogio dividem o do meio. */}
+      <div className={styles.turn}>
+        <Button variant="sunny" className={styles.sound} aria-label={isPlaying ? t.stopSound : t.hearSound} aria-pressed={isPlaying} rippling={isPlaying} onClick={toggleSound}>
+          <Icon name={isPlaying ? "stop" : "sound"} />
+        </Button>
+
+        <div className={styles.answer}>
+          {done && <p role="status" className={styles.praise}><img src={animal.photo} alt="" className={styles.sticker} /> {praise}</p>}
+          {!done && gameJudges && (
+            <Button
+              variant={mic.phase === "idle" ? "primary" : "soft"}
+              className={mic.phase === "listening" ? styles.listening : ""}
+              aria-disabled={mic.phase === "loading" || mic.phase === "checking"}
+              onClick={() => { if (mic.phase === "listening") mic.stop(); else if (mic.phase === "idle") speakNow(); }}
+            >
+              <span ref={mic.ring} className={styles.mic}><Icon name="mic" /></span>
+              <span aria-live="polite">{micText}</span>
+            </Button>
+          )}
+          {!done && !gameJudges && (
+            <div role="group" aria-label={t.adultControls} className={styles.judges}>
+              <Button onClick={adultTryAgain}><Icon name="again" /> {t.tryAgain}</Button>
+              <Button variant="primary" onClick={() => accept(false)}><Icon name="check" /> {t.correct}</Button>
+            </div>
+          )}
+        </div>
+
+        <Button className={styles.name} aria-label={revealed ? t.hearName : t.showName} disabled={revealed && !speech.available} onClick={revealed ? sayName : showName}>
+          <Icon name={revealed ? "speak" : "name"} />
+        </Button>
+      </div>
+
+      <div ref={steps} className={styles.steps}>
+        <Button disabled={!hasBack} onClick={onBack}><Icon name="back" /> {TEXT[languageId].back}</Button>
+        <button type="button" className={styles.override} aria-label={t.countCorrect} disabled={!gameJudges || done} onClick={() => accept(true)}>
+          <Icon name="check" /> {t.adult}
+        </button>
+        <Button data-next onClick={onNext}>{TEXT[languageId].next} <Icon name="next" /></Button>
+      </div>
+    </>
+  );
+}

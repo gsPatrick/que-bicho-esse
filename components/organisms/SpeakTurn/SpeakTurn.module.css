@@ -1,0 +1,23 @@
+.sign { padding: 4px 16px 6px; background: var(--color-surface); border-radius: var(--radius-photo); box-shadow: var(--paper-shadow); }
+.hint { min-height: 1.35em; font-size: clamp(1rem, 2.4vw, 1.375rem); font-weight: 700; line-height: 1.35; text-align: center; }
+
+.turn { display: grid; grid-template: "sound answer name" auto / 68px minmax(0, 1fr) 68px; gap: 10px; }
+.sound { grid-area: sound; }
+.name { grid-area: name; }
+.answer { grid-area: answer; display: grid; min-height: 70px; }
+.judges { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; --text-button: clamp(1rem, 2.4vw, 1.375rem); }
+.praise { display: flex; align-items: center; justify-content: center; gap: 12px; padding-inline: 8px; background: var(--color-surface); border-radius: var(--radius-control); font-size: clamp(1.25rem, 2.8vw, 2rem); font-weight: 700; line-height: 1.15; }
+.sticker { width: 62px; height: 62px; flex-shrink: 0; object-fit: cover; padding: 4px; background: #fff; border-radius: 16px; box-shadow: 0 0 0 1px var(--color-line), var(--paper-shadow); }
+
+/* o anel cresce com a voz: --level vem do microfone, de 0 a 1 */
+.mic { --level: 0; display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; }
+.listening .mic { background: var(--accent); color: #fff; box-shadow: 0 0 0 calc(2px + var(--level) * 9px) var(--edge); transition: box-shadow 160ms linear; }
+
+.steps { display: grid; grid-template-columns: minmax(0, 1fr) 68px minmax(0, 1fr); gap: 10px; }
+.override { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; color: var(--color-ink); font-size: 0.8125rem; line-height: 1.2; }
+.override:disabled { visibility: hidden; }
+
+/* tela deitada: a coluna é estreita, então a resposta fica com a linha inteira */
+@media (min-width: 640px) and (min-aspect-ratio: 5/4) and (min-height: 481px) {
+  .turn { grid-template: "answer answer" auto "sound name" auto / 1fr 1fr; }
+}
