@@ -134,7 +134,7 @@ export default function AnimalGame({ categoryId, languageId }) {
   }
 
   return (
-    <main className={styles.page} data-habitat={categoryId}>
+    <main className={`${styles.page} ${speaking ? styles.speaking : ""}`} data-habitat={categoryId}>
       <Habitat id={categoryId} groundClass={styles.ground} />
 
       <header className={styles.top}>

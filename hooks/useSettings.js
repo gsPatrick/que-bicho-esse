@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 
 const KEY = "que-bicho-e-esse";
-const DEFAULTS = { volume: 0.5, uppercase: true, speakName: false, showPortuguese: false, language: null, shuffle: false, animations: true, hidden: [] };
+const DEFAULTS = { volume: 0.5, uppercase: true, speakName: false, showPortuguese: false, language: null, shuffle: false, animations: true, fanfare: true, hidden: [] };
 
 /** Preferências da pessoa adulta, guardadas só neste aparelho. */
 export default function useSettings() {

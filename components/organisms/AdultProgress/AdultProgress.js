@@ -46,7 +46,7 @@ export default function AdultProgress() {
       <Choice legend="Quem avalia" name="juiz" value={ready && progress.judge} onChange={(judge) => choose({ judge })} options={[["jogo", "O jogo"], ["adulto", "O adulto"]]} />
       {progress.judge === "jogo" && (
         <>
-          <p className={styles.note}>O jogo escuta pelo microfone, dentro deste aparelho. A voz não é gravada nem enviada. Ele pode se enganar: quando a criança acertar e o jogo não perceber, toque em “Adulto”, entre Voltar e Próximo, para contar como certo.</p>
+          <p className={styles.note}>O jogo escuta pelo microfone, dentro deste aparelho. A voz não é gravada nem enviada. Ele pode se enganar: quando a criança acertar e o jogo não perceber, toque em “Adulto”, perto do Próximo, para contar como certo.</p>
           <Choice legend="Exigência" name="exigencia" value={ready && progress.strictness} onChange={(strictness) => choose({ strictness })} options={[["facil", "Fácil"], ["media", "Média"], ["alta", "Alta"]]} />
         </>
       )}

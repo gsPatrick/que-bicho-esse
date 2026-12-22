@@ -13,11 +13,20 @@
 .mic { --level: 0; display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; }
 .listening .mic { background: var(--accent); color: #fff; box-shadow: 0 0 0 calc(2px + var(--level) * 9px) var(--edge); transition: box-shadow 160ms linear; }
 
-.steps { display: grid; grid-template-columns: minmax(0, 1fr) 68px minmax(0, 1fr); gap: 10px; }
-.override { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; color: var(--color-ink); font-size: 0.8125rem; line-height: 1.2; }
+/* sem "Voltar", "Próximo" ocupa a linha toda. O botão do adulto fica sempre embaixo, no meio. */
+.steps { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; }
+.steps > * { flex: 1 1 0; min-width: 0; }
+.steps > .override { display: flex; align-items: center; justify-content: center; gap: 6px; flex: 0 0 100%; min-height: 40px; color: var(--color-ink); font-size: 0.9375rem; line-height: 1.2; }
 .override:disabled { visibility: hidden; }
 
 /* tela deitada: a coluna é estreita, então a resposta fica com a linha inteira */
 @media (min-width: 640px) and (min-aspect-ratio: 5/4) and (min-height: 481px) {
   .turn { grid-template: "answer answer" auto "sound name" auto / 1fr 1fr; }
+  .hint { min-height: 2.7em; font-size: 1rem; }
 }
+/* tela baixa e em pé (Fold fechado com a barra do navegador): o botão do adulto vai para o canto, e a foto não encolhe */
+@media (max-height: 600px) and (max-aspect-ratio: 5/4) {
+  .steps { flex-wrap: nowrap; }
+  .steps > .override { order: -1; flex: 0 0 64px; flex-direction: column; gap: 0; min-height: 64px; font-size: 0.8125rem; }
+}
+@media (max-width: 340px) { .hint { min-height: 2.7em; } .turn { grid-template-columns: 60px minmax(0, 1fr) 60px; gap: 8px; } .mic { width: 32px; height: 32px; } }

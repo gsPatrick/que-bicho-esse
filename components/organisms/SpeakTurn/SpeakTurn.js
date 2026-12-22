@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Button from "@/components/atoms/Button/Button";
 import Icon from "@/components/atoms/Icon/Icon";
+import Applause from "@/components/organisms/Applause/Applause";
 import NameReveal from "@/components/molecules/NameReveal/NameReveal";
 import useListening from "@/hooks/useListening";
 import { cannotHear, judgeSpeech } from "@/lib/judgeSpeech";
@@ -23,6 +24,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
   const status = round.statusOf(animal.id);
   const [helped, setHelped] = useState(false);
   const [unheard, setUnheard] = useState(false);
+  const [party, setParty] = useState(false);
   const steps = useRef(null);
   const lastTry = useRef(-DOUBLE_TAP);
   const wasDone = useRef(status === "done");
@@ -80,8 +82,9 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
   function accept(byAdult) {
     mic.cancel();
     setUnheard(false);
+    sound.stop();
     round.markCorrect(animal.id, byAdult);
-    if (settings.speakName) sayName();
+    setParty(true);
   }
 
   // um toque duplo sem querer não vira duas tentativas
@@ -114,6 +117,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
 
   return (
     <>
+      {party && <Applause praise={praise} name={name} photo={animal.photo} feathers={round.goalsReached} volume={settings.volume} music={settings.fanfare} speak={speech.speak} onDone={() => setParty(false)} />}
       <div className={styles.sign}>
         <NameReveal
           question={t.prompt}
@@ -158,11 +162,13 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
       </div>
 
       <div ref={steps} className={styles.steps}>
-        <Button disabled={!hasBack} onClick={onBack}><Icon name="back" /> {TEXT[languageId].back}</Button>
-        <button type="button" className={styles.override} aria-label={t.countCorrect} disabled={!gameJudges || done} onClick={() => accept(true)}>
-          <Icon name="check" /> {t.adult}
-        </button>
+        {hasBack && <Button onClick={onBack}><Icon name="back" /> {TEXT[languageId].back}</Button>}
         <Button data-next onClick={onNext}>{TEXT[languageId].next} <Icon name="next" /></Button>
+        {wantsGame && (
+          <button type="button" className={styles.override} aria-label={t.countCorrect} disabled={!gameJudges || done} onClick={() => accept(true)}>
+            <Icon name="check" /> {t.adult}
+          </button>
+        )}
       </div>
     </>
   );

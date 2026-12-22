@@ -47,6 +47,7 @@ export default function AdultSettings() {
         <Check label="Nome em letras maiúsculas" checked={settings.uppercase} onChange={(e) => update({ uppercase: e.target.checked })} />
         <Check label="Misturar a ordem dos animais" checked={settings.shuffle} onChange={(e) => update({ shuffle: e.target.checked })} />
         <Check label="Animações" checked={settings.animations} onChange={(e) => update({ animations: e.target.checked })} />
+        <Check label="Música quando acertar" checked={settings.fanfare} onChange={(e) => update({ fanfare: e.target.checked })} />
         <Check label="Mostrar também em português no modo inglês" checked={settings.showPortuguese} onChange={(e) => update({ showPortuguese: e.target.checked })} />
         {canSpeak && <Check label="Falar o nome quando ele aparecer" checked={settings.speakName} onChange={(e) => update({ speakName: e.target.checked })} />}
         {!speechPt.available && <p className={styles.note}>Este aparelho não tem voz em português instalada, então o jogo não fala os nomes em português.</p>}
