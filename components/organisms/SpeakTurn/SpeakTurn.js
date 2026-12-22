@@ -38,7 +38,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
   const done = status === "done";
   const together = status === "together";
   const revealed = helped || together || done;
-  const isPlaying = sound.playing === animal.sound;
+  const isPlaying = Boolean(animal.sound) && sound.playing === animal.sound;
   const praise = t.praise[Math.max(0, round.earned.indexOf(animal.id)) % t.praise.length];
 
   const reason = (wordless && t.noWord) || (mic.problem === "mic" && t.noMic) || (mic.problem === "engine" && t.noEngine);
@@ -131,7 +131,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
 
       {/* Lugares fixos: som, resposta, nome. Microfone, botões do adulto e elogio dividem o do meio. */}
       <div className={styles.turn}>
-        <Button variant="sunny" className={styles.sound} aria-label={isPlaying ? t.stopSound : t.hearSound} aria-pressed={isPlaying} rippling={isPlaying} onClick={toggleSound}>
+        <Button variant="sunny" className={styles.sound} disabled={!animal.sound} aria-label={isPlaying ? t.stopSound : t.hearSound} aria-pressed={isPlaying} rippling={isPlaying} onClick={toggleSound}>
           <Icon name={isPlaying ? "stop" : "sound"} />
         </Button>
 

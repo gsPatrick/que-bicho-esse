@@ -66,13 +66,13 @@ export default function AdultSettings() {
             <legend>{category.name.pt}</legend>
             <ul className={styles.list}>
               {ANIMALS.filter((a) => a.category === category.id).map((a) => {
-                const playing = sound.playing === a.sound;
+                const playing = Boolean(a.sound) && sound.playing === a.sound;
                 return (
                   <li key={a.id}>
                     <Check label={a.name.pt} checked={!hidden.includes(a.id)} onChange={(e) => toggleAnimal(a.id, e.target.checked)} />
-                    <button type="button" className={styles.listen} aria-label={`${playing ? "Parar" : "Ouvir"} ${a.name.pt}`} onClick={() => (playing ? sound.stop() : sound.play(a.sound))}>
+                    {a.sound && <button type="button" className={styles.listen} aria-label={`${playing ? "Parar" : "Ouvir"} ${a.name.pt}`} onClick={() => (playing ? sound.stop() : sound.play(a.sound))}>
                       <Icon name={playing ? "stop" : "sound"} />
-                    </button>
+                    </button>}
                   </li>
                 );
               })}

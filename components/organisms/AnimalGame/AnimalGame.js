@@ -120,8 +120,8 @@ export default function AnimalGame({ categoryId, languageId }) {
   }
 
   const name = animal.name[languageId];
-  const isPlaying = sound.playing === animal.sound;
-  const failed = sound.failed === animal.sound;
+  const isPlaying = Boolean(animal.sound) && sound.playing === animal.sound;
+  const failed = Boolean(animal.sound) && sound.failed === animal.sound;
   const done = speaking && round.statusOf(animal.id) === "done";
   const mood = ((isPlaying || micOpen) && "listening") || (speech.speaking && "speaking") || ((revealed || done) && "happy") || "idle";
 
@@ -187,10 +187,10 @@ export default function AnimalGame({ categoryId, languageId }) {
             </div>
 
             <div className={styles.main}>
-              <Button variant="sunny" aria-pressed={isPlaying} rippling={isPlaying} onClick={() => { speech.hush(); if (isPlaying) sound.stop(); else sound.play(animal.sound); }}>
+              {animal.sound && <Button variant="sunny" aria-pressed={isPlaying} rippling={isPlaying} onClick={() => { speech.hush(); if (isPlaying) sound.stop(); else sound.play(animal.sound); }}>
                 <Icon name={isPlaying ? "stop" : "sound"} />
                 {failed ? <span role="status" className={styles.error}>{t.soundFailed}</span> : (isPlaying ? t.stopSound : t.hearSound)}
-              </Button>
+              </Button>}
               <Button
                 variant="primary"
                 disabled={revealed && !speech.available}

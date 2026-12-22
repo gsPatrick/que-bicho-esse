@@ -7,6 +7,7 @@ import { Sticker, StickerPlace } from "@/components/molecules/Sticker/Sticker";
 import useAnimalSound from "@/hooks/useAnimalSound";
 import useProgress from "@/hooks/useProgress";
 import useSettings from "@/hooks/useSettings";
+import useSpeech from "@/hooks/useSpeech";
 import { ANIMALS, CATEGORIES } from "@/lib/animals";
 import { TEXT } from "@/lib/i18n";
 import { hasSticker } from "@/lib/rewards";
@@ -19,6 +20,7 @@ export default function StickerAlbum({ languageId }) {
   const { progress, ready } = useProgress();
   const { settings, ready: settingsReady } = useSettings();
   const sound = useAnimalSound(settings.volume);
+  const speech = useSpeech(languageId, settings.volume);
   const loaded = ready && settingsReady;
   // o que a pessoa adulta tirou do jogo também sai daqui; a figurinha volta se o animal voltar
   const visible = ANIMALS.filter((a) => !settings.hidden.includes(a.id));
@@ -38,10 +40,10 @@ export default function StickerAlbum({ languageId }) {
             <ul className={styles.grid}>
               {animals.map((animal) => {
                 if (!hasSticker(progress, animal.id)) return <li key={animal.id} aria-hidden="true"><StickerPlace /></li>;
-                const playing = sound.playing === animal.sound;
+                const playing = Boolean(animal.sound) && sound.playing === animal.sound;
                 return (
                   <li key={animal.id}>
-                    <Sticker animal={animal} languageId={languageId} label={t.playSticker(animal.name[languageId])} playing={playing} onToggle={() => (playing ? sound.stop() : sound.play(animal.sound))} />
+                    <Sticker animal={animal} languageId={languageId} label={t.playSticker(animal.name[languageId])} playing={playing} onToggle={() => { sound.stop(); if (!animal.sound) speech.speak(animal.name[languageId]); else if (!playing) sound.play(animal.sound); }} />
                   </li>
                 );
               })}

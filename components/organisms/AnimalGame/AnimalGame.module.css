@@ -69,3 +69,6 @@
 .memories img:nth-of-type(3) { transform: rotate(0deg); animation-delay: 300ms; }
 .celebrating { position: absolute; z-index: 1; left: calc(50% - var(--bird) / 2); bottom: calc(100% - 9px); width: var(--bird); }
 @keyframes settle { from { opacity: 0; transform: translateY(30px); } }
+
+/* animal sem gravação: "Mostrar o nome" ocupa a linha toda */
+.main > :only-child { grid-column: 1 / -1; }

@@ -40,9 +40,26 @@ export default function AdultProgress() {
     .filter((row) => row.pt.tries + row.en.tries > 0);
   const canReset = rows.length > 0 || progress.goalsReached > 0;
 
+  const resetBlock = (
+    <>
+      {step !== "confirm" && <Button disabled={!canReset} onClick={() => setStep("confirm")}>Zerar progresso</Button>}
+      {step === "confirm" && (
+        <div role="group" aria-label="Confirmar" className={styles.confirm}>
+          <p>Zerar todas as figurinhas, penas e tentativas? Não dá para desfazer.</p>
+          <div ref={cancel} className={styles.actions}>
+            <Button onClick={() => setStep("idle")}>Cancelar</Button>
+            <Button variant="primary" onClick={() => { reset(); setStep("erased"); }}>Sim, zerar</Button>
+          </div>
+        </div>
+      )}
+      <p role="status" className={styles.note}>{step === "erased" && !canReset && "Progresso zerado."}</p>
+    </>
+  );
+
   return (
     <section className={styles.block} aria-busy={!ready}>
       <h2>Modo Falar</h2>
+      {resetBlock}
       <Choice legend="Quem avalia" name="juiz" value={ready && progress.judge} onChange={(judge) => choose({ judge })} options={[["jogo", "O jogo"], ["adulto", "O adulto"]]} />
       {progress.judge === "jogo" && (
         <>
@@ -63,17 +80,6 @@ export default function AdultProgress() {
         </table>
       ) : <p className={styles.note}>Nenhuma tentativa ainda.</p>}
 
-      {step !== "confirm" && canReset && <Button onClick={() => setStep("confirm")}>Apagar progresso</Button>}
-      {step === "confirm" && (
-        <div role="group" aria-label="Confirmar" className={styles.confirm}>
-          <p>Apagar todas as figurinhas, penas e tentativas? Não dá para desfazer.</p>
-          <div ref={cancel} className={styles.actions}>
-            <Button onClick={() => setStep("idle")}>Cancelar</Button>
-            <Button variant="primary" onClick={() => { reset(); setStep("erased"); }}>Sim, apagar</Button>
-          </div>
-        </div>
-      )}
-      <p role="status" className={styles.note}>{step === "erased" && !canReset && "Progresso apagado."}</p>
     </section>
   );
 }

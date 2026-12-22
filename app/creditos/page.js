@@ -21,7 +21,7 @@ export default function CreditsPage() {
           <li key={a.id}>
             <h2>{a.name.pt}</h2>
             <Credit label="Foto" item={credits[a.id].photo} />
-            <Credit label="Som" item={credits[a.id].sound} />
+            {a.sound && <Credit label="Som" item={credits[a.id].sound} />}
           </li>
         ))}
       </ul>

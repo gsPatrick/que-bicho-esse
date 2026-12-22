@@ -24,7 +24,7 @@ export default function AppShell() {
     if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator) {
       navigator.serviceWorker.register("/sw.js").catch(() => {});
       navigator.serviceWorker.ready.then(({ active }) => {
-        setTimeout(() => active?.postMessage({ type: "guardar", pages: PAGES, media: ANIMALS.flatMap((a) => [a.photo, a.sound]) }), 4000);
+        setTimeout(() => active?.postMessage({ type: "guardar", pages: PAGES, media: ANIMALS.flatMap((a) => [a.photo, a.sound]).filter(Boolean) }), 4000);
       });
       navigator.storage?.persist?.();
     }
