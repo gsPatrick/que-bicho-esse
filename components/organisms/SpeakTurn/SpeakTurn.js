@@ -100,12 +100,12 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
     sayName();
   }
 
-  async function speakNow() {
+  async function speakNow(held) {
     // o microfone nunca abre com o som ou a voz do jogo tocando
     sound.stop();
     speech.hush();
     setUnheard(false);
-    const result = await mic.start(round.strictness === "muitofacil" ? buildSecondChance(animal, languageId) : null);
+    const result = await mic.start(round.strictness === "muitofacil" ? buildSecondChance(animal, languageId) : null, held);
     if (!result) return;
     const verdict = judgeSpeech({ heard: result.heard, guess: result.guess, animal, languageId, strictness: round.strictness });
     if (verdict === "right") accept(false);
@@ -113,7 +113,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
     else setUnheard(true);
   }
 
-  const micText = { loading: t.loading, idle: t.speak, listening: t.listening, checking: t.checking }[mic.phase];
+  const micText = { loading: t.loading, idle: t.hold, listening: t.listening, checking: t.checking }[mic.phase];
 
   return (
     <>
@@ -140,9 +140,17 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
           {!done && gameJudges && (
             <Button
               variant={mic.phase === "idle" ? "primary" : "soft"}
-              className={mic.phase === "listening" ? styles.listening : ""}
+              className={`${styles.hold} ${mic.phase === "listening" ? styles.listening : ""}`}
               aria-disabled={mic.phase === "loading" || mic.phase === "checking"}
-              onClick={() => { if (mic.phase === "listening") mic.stop(); else if (mic.phase === "idle") speakNow(); }}
+              onPointerDown={(event) => {
+                if (event.button !== 0) return;
+                event.currentTarget.setPointerCapture?.(event.pointerId);
+                if (mic.phase === "listening") mic.stop();
+                else if (mic.phase === "idle") speakNow(true);
+              }}
+              onPointerUp={mic.release}
+              onPointerCancel={mic.release}
+              onClick={(event) => { if (event.detail !== 0) return; if (mic.phase === "listening") mic.stop(); else if (mic.phase === "idle") speakNow(false); }}
             >
               <span ref={mic.ring} className={styles.mic}><Icon name="mic" /></span>
               <span aria-live="polite">{micText}</span>

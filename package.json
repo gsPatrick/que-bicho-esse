@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3005",
+    "prebuild": "node scripts/version.mjs",
     "build": "next build"
   },
   "dependencies": {

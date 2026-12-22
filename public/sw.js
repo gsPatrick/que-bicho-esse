@@ -36,6 +36,7 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== location.origin) return;
+  if (url.pathname === "/versao.txt") return; // sempre da internet
   const clean = url.origin + url.pathname;
   if (request.mode === "navigate" && !/\/$|\.[a-z]+$/.test(url.pathname)) {
     event.respondWith(Response.redirect(`${clean}/`, 302));

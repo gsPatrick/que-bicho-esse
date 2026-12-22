@@ -30,17 +30,18 @@ export default function useListening(languageId, enabled) {
   }, [languageId, enabled]);
 
   /** Devolve o que foi dito, ou null se nada deve ser avaliado. */
-  const start = useCallback(async (secondChance) => {
+  const start = useCallback(async (secondChance, held = false) => {
     if (active.current) return null;
-    const turn = { stop: new AbortController(), cancel: new AbortController() };
+    const turn = { stop: new AbortController(), cancel: new AbortController(), held, openedAt: 0 };
     active.current = turn;
     const result = await listen({
       languageId,
       grammar,
       secondChance,
+      isHeld: () => turn.held,
       stopSignal: turn.stop.signal,
       cancelSignal: turn.cancel.signal,
-      onListening: () => setPhase("listening"),
+      onListening: () => { turn.openedAt = performance.now(); setPhase("listening"); },
       onChecking: () => setPhase("checking"),
       onLevel: (level) => ring.current?.style.setProperty("--level", level.toFixed(2)),
     });
@@ -53,7 +54,14 @@ export default function useListening(languageId, enabled) {
   }, [languageId, grammar]);
 
   const stop = useCallback(() => active.current?.stop.abort(), []);
+  /** Soltou o botão. Se foi só um toque, o microfone continua e fecha sozinho no silêncio. */
+  const release = useCallback(() => {
+    const turn = active.current;
+    if (!turn?.held) return;
+    turn.held = false;
+    if (turn.openedAt && performance.now() - turn.openedAt > 450) turn.stop.abort();
+  }, []);
   const cancel = useCallback(() => active.current?.cancel.abort(), []);
 
-  return { phase, problem, ring, start, stop, cancel };
+  return { phase, problem, ring, start, stop, release, cancel };
 }

@@ -9,6 +9,9 @@
 .praise { display: flex; align-items: center; justify-content: center; gap: 12px; padding-inline: 8px; background: var(--color-surface); border-radius: var(--radius-control); font-size: clamp(1.25rem, 2.8vw, 2rem); font-weight: 700; line-height: 1.15; }
 .sticker { width: 62px; height: 62px; flex-shrink: 0; object-fit: cover; padding: 4px; background: #fff; border-radius: 16px; box-shadow: 0 0 0 1px var(--color-line), var(--paper-shadow); }
 
+/* segurar para falar: o dedo parado não vira rolagem */
+.hold { touch-action: none; }
+
 /* o anel cresce com a voz: --level vem do microfone, de 0 a 1 */
 .mic { --level: 0; display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; }
 .listening .mic { background: var(--accent); color: #fff; box-shadow: 0 0 0 calc(2px + var(--level) * 9px) var(--edge); transition: box-shadow 160ms linear; }
