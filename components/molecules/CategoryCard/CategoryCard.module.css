@@ -5,8 +5,12 @@
 .photos { display: grid; height: clamp(120px, 20vw, 190px); margin: 10px 10px -8px; overflow: hidden; background: var(--color-surface); border: 5px solid var(--color-surface); border-radius: 20px 20px 0 0; gap: 4px; }
 .photos[data-many] { grid-template: repeat(2, minmax(0, 1fr)) / repeat(2, minmax(0, 1fr)); }
 .photos img { width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+/* bandeira, número e cor aparecem inteiros */
+.photos .whole { object-fit: contain; background: #dbe6e4; }
+[data-habitat="cores"] .whole { background: #ece7da; }
+[data-habitat="numeros"] .whole { background: #fdf3c9; }
 .pocket { position: relative; display: flex; flex: 1; align-items: center; min-height: 68px; padding: 8px 16px; background: var(--accent); color: #fff; font-size: clamp(1.125rem, 1.9vw, 1.375rem); font-weight: 700; line-height: 1.2; }
 .landmark { position: absolute; right: 10px; bottom: calc(100% - 1px); width: clamp(44px, 24%, 72px); }
 @keyframes rise { from { opacity: 0; transform: translateY(28px); } }
-.card:last-child::before { background: var(--sun-dark); }
-.card:last-child .pocket { background: var(--sun); color: var(--accent-dark); }
+.everything::before { background: var(--sun-dark); }
+.everything .pocket { background: var(--sun); color: var(--accent-dark); }

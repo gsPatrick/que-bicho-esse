@@ -3,6 +3,10 @@
    --sky fundo, --far e --near camadas de papel. Botões e títulos usam sempre o verde e o amarelo do papagaio
    (--accent, --sun..., em globals.css), iguais em todos os lugares. */
 :root, [data-habitat="todos"] { --sky: #fdeeb0; --far: #bcd98a; --near: #6fb072; }
+[data-habitat="objetos"] { --sky: #fde3c4; --far: #f0c08a; --near: #d9925a; }
+[data-habitat="cores"] { --sky: #e6f1fb; --far: #f6c6d3; --near: #9fc98a; }
+[data-habitat="numeros"] { --sky: #e4e9f8; --far: #b9c6ea; --near: #7f94c9; }
+[data-habitat="paises"] { --sky: #d3ecf5; --far: #a8d5b0; --near: #5fa779; }
 [data-habitat="fazenda"] { --sky: #fbe6b0; --far: #c5d38a; --near: #8db566; }
 [data-habitat="selva"] { --sky: #fbd2a2; --far: #eab765; --near: #cf9440; }
 [data-habitat="floresta"] { --sky: #cfe5cb; --far: #8fbb8c; --near: #4f8a60; }

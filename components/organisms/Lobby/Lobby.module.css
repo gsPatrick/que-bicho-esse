@@ -1,0 +1,10 @@
+.page { position: relative; min-height: 100dvh; padding: max(clamp(12px, 3vh, 36px), env(safe-area-inset-top)) max(var(--pad-right), calc((100vw - 1280px) / 2)) max(32px, env(safe-area-inset-bottom)) max(var(--pad-left), calc((100vw - 1280px) / 2)); }
+/* o cenário fica parado enquanto os cartões rolam por cima */
+.backdrop { position: fixed; inset: 0; }
+.ground { position: absolute; inset: auto 0 0; height: 14vh; }
+.header { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; margin-bottom: clamp(14px, 2.6vh, 28px); }
+.title { display: flex; align-items: center; gap: 0.25em; font-family: var(--font-display); color: var(--accent); font-weight: 400; font-size: var(--text-title); line-height: 1.1; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+/* o jeito de brincar: Explorar ou Falar */
+.modes { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 20px; }
+@media (max-width: 560px) { .links { --text-button: 1.0625rem; gap: 6px 12px; } }

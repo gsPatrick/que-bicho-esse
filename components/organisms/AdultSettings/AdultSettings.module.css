@@ -14,3 +14,5 @@
 .listen { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; font-size: 1.25rem; color: var(--accent); }
 .listen:hover { background: var(--tint); }
 .link { color: var(--color-muted); text-decoration: underline; text-underline-offset: 4px; }
+.theme { width: 100%; border-bottom: 1px solid var(--color-line); }
+.theme summary { display: list-item; padding: 14px 0; font-size: 1.25rem; font-weight: 700; cursor: pointer; }

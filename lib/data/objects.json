@@ -1,0 +1,1840 @@
+{
+ "groups": [
+  {
+   "id": "casa",
+   "name": [
+    "Casa",
+    "House"
+   ],
+   "cover": "obj-celular"
+  },
+  {
+   "id": "transporte",
+   "name": [
+    "Transporte",
+    "Transport"
+   ],
+   "cover": "obj-onibus"
+  },
+  {
+   "id": "musica",
+   "name": [
+    "Música",
+    "Music"
+   ],
+   "cover": "obj-violao"
+  },
+  {
+   "id": "brincar",
+   "name": [
+    "Brincar e criar",
+    "Play and make"
+   ],
+   "cover": "obj-bola"
+  }
+ ],
+ "items": [
+  {
+   "id": "obj-celular",
+   "group": "casa",
+   "name": [
+    "Celular",
+    "Cell phone"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Ka Kit Pang, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Apple_phones.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": null,
+   "sure": true,
+   "also": {
+    "pt": [
+     "telefone",
+     "telefone celular",
+     "fone"
+    ],
+    "en": [
+     "phone",
+     "smartphone",
+     "mobile phone",
+     "mobile",
+     "telephone"
+    ]
+   }
+  },
+  {
+   "id": "obj-campainha",
+   "group": "casa",
+   "name": [
+    "Campainha",
+    "Doorbell"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Ring, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Ring_video_doorbell.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "vdr3",
+    "url": "https://freesound.org/people/vdr3/sounds/393333/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "campainha da porta"
+    ],
+    "en": [
+     "bell",
+     "door bell"
+    ]
+   }
+  },
+  {
+   "id": "obj-relogio",
+   "group": "casa",
+   "name": [
+    "Relógio",
+    "Clock"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Islander61, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Modern_functual_kept_battery_driven_wall_clock.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "Jay_You",
+    "url": "https://freesound.org/people/Jay_You/sounds/384087/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "relógio de parede"
+    ],
+    "en": [
+     "wall clock"
+    ]
+   }
+  },
+  {
+   "id": "obj-despertador",
+   "group": "casa",
+   "name": [
+    "Despertador",
+    "Alarm clock"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Sahaib, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:744_in_South_Lanarkshire,_Scotland.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "israra",
+    "url": "https://freesound.org/people/israra/sounds/434055/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "relógio despertador",
+     "relógio",
+     "alarme"
+    ],
+    "en": [
+     "alarm",
+     "clock"
+    ]
+   }
+  },
+  {
+   "id": "obj-porta",
+   "group": "casa",
+   "name": [
+    "Porta",
+    "Door"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Bryn Pinzgauer, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/12394349@N06/3686899396",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "rdneubauer",
+    "url": "https://freesound.org/people/rdneubauer/sounds/93771/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": [
+     "front door"
+    ]
+   }
+  },
+  {
+   "id": "obj-torneira",
+   "group": "casa",
+   "name": [
+    "Torneira",
+    "Faucet"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Adam S. Keck, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Kitchen_Faucet_in_Sunlight.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "theshaggyfreak",
+    "url": "https://freesound.org/people/theshaggyfreak/sounds/274997/",
+    "lic": "cc-by-nc"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "bica"
+    ],
+    "en": [
+     "tap",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "obj-privada",
+   "group": "casa",
+   "name": [
+    "Privada",
+    "Toilet"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Acabashi, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Pret_a_Manger_Armitage_Shanks_lavatory_Tottenham_Hale_London_England_01.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "ZuluT",
+    "url": "http://www.freesound.org/people/ZuluT/sounds/70280/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "vaso sanitário",
+     "vaso",
+     "sanitário"
+    ],
+    "en": [
+     "toilet bowl",
+     "potty"
+    ]
+   }
+  },
+  {
+   "id": "obj-chuveiro",
+   "group": "casa",
+   "name": [
+    "Chuveiro",
+    "Shower"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) sburke2478, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/14863785@N03/3252596677",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "Caitlin_100",
+    "url": "https://freesound.org/people/Caitlin_100/sounds/365657/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "ducha"
+    ],
+    "en": [
+     "shower head"
+    ]
+   }
+  },
+  {
+   "id": "obj-chaleira",
+   "group": "casa",
+   "name": [
+    "Chaleira",
+    "Kettle"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Plorpy2, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Boilingkettle.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "Oddworld",
+    "url": "https://freesound.org/people/Oddworld/sounds/171248/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": [
+     "tea kettle"
+    ]
+   }
+  },
+  {
+   "id": "obj-microondas",
+   "group": "casa",
+   "name": [
+    "Micro-ondas",
+    "Microwave"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Brent Payne, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/brentdpayne/3495588300",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "GallerShades",
+    "url": "https://freesound.org/people/GallerShades/sounds/83703/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "microondas",
+     "forno de micro-ondas"
+    ],
+    "en": [
+     "microwave oven"
+    ]
+   }
+  },
+  {
+   "id": "obj-chaves",
+   "group": "casa",
+   "name": [
+    "Chave",
+    "Key"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Shixart1985, some rights reserved (CC BY 2.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:A_hand_holds_a_set_of_keys.jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "deleted_user_7146007",
+    "url": "https://freesound.org/people/deleted_user_7146007/sounds/383765/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "chaves",
+     "chaveiro"
+    ],
+    "en": [
+     "keys",
+     "keychain"
+    ]
+   }
+  },
+  {
+   "id": "obj-maquinadelavar",
+   "group": "casa",
+   "name": [
+    "Máquina de lavar",
+    "Washing machine"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Mark Hillary, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/markhillary/2473522040",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "JustinBW",
+    "url": "https://freesound.org/people/JustinBW/sounds/70163/",
+    "lic": "cc-by"
+   },
+   "sure": false,
+   "also": {
+    "pt": [
+     "lavadora",
+     "máquina",
+     "máquina de lavar roupa"
+    ],
+    "en": [
+     "washer"
+    ]
+   }
+  },
+  {
+   "id": "obj-vassoura",
+   "group": "casa",
+   "name": [
+    "Vassoura",
+    "Broom"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "Yoshibay, no rights reserved (public domain)",
+    "url": "https://commons.wikimedia.org/wiki/File:20140418_broom2.jpg",
+    "lic": "pd"
+   },
+   "sound": {
+    "by": "JuanFG",
+    "url": "https://freesound.org/people/JuanFG/sounds/471743",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-ventilador",
+   "group": "casa",
+   "name": [
+    "Ventilador",
+    "Fan"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "www.Pixel.la Free Stock Photos, no rights reserved (CC0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_fan_with_spinning_blades.jpg",
+    "lic": "cc0"
+   },
+   "sound": {
+    "by": "3863",
+    "url": "https://freesound.org/people/3863/sounds/235362/",
+    "lic": "cc0"
+   },
+   "sure": false,
+   "also": {
+    "pt": [
+     "circulador de ar"
+    ],
+    "en": [
+     "electric fan"
+    ]
+   }
+  },
+  {
+   "id": "obj-aspirador",
+   "group": "casa",
+   "name": [
+    "Aspirador",
+    "Vacuum cleaner"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Photograph by Mike Peel (www.mikepeel.net)., some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_1636.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "bdunis4",
+    "url": "https://freesound.org/people/bdunis4/sounds/271460/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "aspirador de pó",
+     "robô aspirador",
+     "robô"
+    ],
+    "en": [
+     "vacuum",
+     "hoover",
+     "robot vacuum",
+     "robot"
+    ]
+   }
+  },
+  {
+   "id": "obj-liquidificador",
+   "group": "casa",
+   "name": [
+    "Liquidificador",
+    "Blender"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Stacy Spensley, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/notahipster/8761978229",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "VSokorelos",
+    "url": "https://freesound.org/people/VSokorelos/sounds/346170/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-secador",
+   "group": "casa",
+   "name": [
+    "Secador",
+    "Hair dryer"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "Batholith, no rights reserved (public domain)",
+    "url": "https://commons.wikimedia.org/wiki/File:Hairdryer_20101109.jpg",
+    "lic": "pd"
+   },
+   "sound": {
+    "by": "kwahmah_02",
+    "url": "https://freesound.org/people/kwahmah_02/sounds/277505/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "secador de cabelo"
+    ],
+    "en": [
+     "hairdryer",
+     "blow dryer",
+     "dryer"
+    ]
+   }
+  },
+  {
+   "id": "obj-escovadedentes",
+   "group": "casa",
+   "name": [
+    "Escova de dentes",
+    "Toothbrush"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) sunshinecity, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/sunshinecity/450509150",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "stomachache",
+    "url": "http://www.freesound.org/people/stomachache/sounds/45641/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "escova",
+     "escova de dente"
+    ],
+    "en": [
+     "brush",
+     "tooth brush"
+    ]
+   }
+  },
+  {
+   "id": "obj-frigideira",
+   "group": "casa",
+   "name": [
+    "Frigideira",
+    "Frying pan"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Afshin Darian, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/micronova/6846531200",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "Benagain",
+    "url": "https://freesound.org/people/Benagain/sounds/353124/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "panela"
+    ],
+    "en": [
+     "pan",
+     "skillet"
+    ]
+   }
+  },
+  {
+   "id": "obj-carro",
+   "group": "transporte",
+   "name": [
+    "Carro",
+    "Car"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Alexander Migl, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_Hybrid_1X7A6284.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "partykus2",
+    "url": "https://freesound.org/people/partykus2/sounds/425158/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "automóvel"
+    ],
+    "en": [
+     "automobile"
+    ]
+   }
+  },
+  {
+   "id": "obj-onibus",
+   "group": "transporte",
+   "name": [
+    "Ônibus",
+    "Bus"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Galeria de Fan Bus, difusión y prensa, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/86223174@N03/14847662830",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "gezortenplotz",
+    "url": "https://freesound.org/people/gezortenplotz/sounds/44791/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "busão"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-trem",
+   "group": "transporte",
+   "name": [
+    "Trem",
+    "Train"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Busfoto.nl, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/maurits1990/2567509491",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "lonemonk",
+    "url": "http://www.freesound.org/people/lonemonk/sounds/122067/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-aviao",
+   "group": "transporte",
+   "name": [
+    "Avião",
+    "Airplane"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) MarcelX42, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Airport_KLM_Cityhopper_Embraer_E195-E2_PH-NXC_(DSC02878).jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "oscaraudiogeek",
+    "url": "https://freesound.org/people/oscaraudiogeek/sounds/431206/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "aeronave"
+    ],
+    "en": [
+     "plane",
+     "aeroplane",
+     "jet"
+    ]
+   }
+  },
+  {
+   "id": "obj-bicicleta",
+   "group": "transporte",
+   "name": [
+    "Bicicleta",
+    "Bicycle"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Ernest, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/viernest/3059718325",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "KeyKrusher",
+    "url": "https://freesound.org/people/KeyKrusher/sounds/173001/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "bike",
+     "bici"
+    ],
+    "en": [
+     "bike"
+    ]
+   }
+  },
+  {
+   "id": "obj-moto",
+   "group": "transporte",
+   "name": [
+    "Moto",
+    "Motorcycle"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Chanokchon, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:2025_Yamaha_MT-07_Y-AMT.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "Silbad",
+    "url": "https://freesound.org/people/Silbad/sounds/414263/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "motocicleta"
+    ],
+    "en": [
+     "motorbike"
+    ]
+   }
+  },
+  {
+   "id": "obj-barco",
+   "group": "transporte",
+   "name": [
+    "Barco",
+    "Boat"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Noah Wulf, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Speedboat_Near_Newport_Beach.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "Slanesh",
+    "url": "https://freesound.org/people/Slanesh/sounds/31776/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "lancha"
+    ],
+    "en": [
+     "motorboat"
+    ]
+   }
+  },
+  {
+   "id": "obj-navio",
+   "group": "transporte",
+   "name": [
+    "Navio",
+    "Ship"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Chilli Head, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/chillihead/3559971357",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "YleArkisto",
+    "url": "https://freesound.org/people/YleArkisto/sounds/325542/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "cruzeiro"
+    ],
+    "en": [
+     "cruise ship"
+    ]
+   }
+  },
+  {
+   "id": "obj-helicoptero",
+   "group": "transporte",
+   "name": [
+    "Helicóptero",
+    "Helicopter"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Ed Uthman, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/euthman/4557215765",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "dwareing",
+    "url": "http://www.freesound.org/people/dwareing/sounds/181071/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": [
+     "chopper"
+    ]
+   }
+  },
+  {
+   "id": "obj-caminhao",
+   "group": "transporte",
+   "name": [
+    "Caminhão",
+    "Truck"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Travelarz, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:IAA_2022_16_travelarz.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "Corsica_S",
+    "url": "https://freesound.org/people/Corsica_S/sounds/22877/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "caminhão caçamba"
+    ],
+    "en": [
+     "lorry",
+     "dump truck"
+    ]
+   }
+  },
+  {
+   "id": "obj-trator",
+   "group": "transporte",
+   "name": [
+    "Trator",
+    "Tractor"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Rick Obst, some rights reserved (CC BY 2.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:2024-07-04_Fourth_of_July_Parade_in_Harrisburg,_Oregon_(97)_(53838194594).jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "radwoc",
+    "url": "https://freesound.org/people/radwoc/sounds/256808/",
+    "lic": "cc0"
+   },
+   "sure": false,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-skate",
+   "group": "transporte",
+   "name": [
+    "Skate",
+    "Skateboard"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Maurizio Pesce, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/pestoverde/15207951965",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "Bruno_Garcez",
+    "url": "https://freesound.org/people/Bruno_Garcez/sounds/243765/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "longboard"
+    ],
+    "en": [
+     "longboard"
+    ]
+   }
+  },
+  {
+   "id": "obj-ambulancia",
+   "group": "transporte",
+   "name": [
+    "Ambulância",
+    "Ambulance"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) SGLeafar, some rights reserved (CC BY 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:2025_Renault_Master_Ambulance.jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "LanDub",
+    "url": "https://freesound.org/people/LanDub/sounds/184623/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-bombeiros",
+   "group": "transporte",
+   "name": [
+    "Caminhão de bombeiros",
+    "Fire truck"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Lav Ulv from Viby J, Denmark, some rights reserved (CC BY 2.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Aarhus_Brandv%C3%A6sen-R1_(17.08.25,_Motorvej_501,_Viby_J)DSC_6522_Balancer_(29780419388).jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "Sandermotions",
+    "url": "https://freesound.org/people/Sandermotions/sounds/377125/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "carro de bombeiros",
+     "bombeiro",
+     "bombeiros"
+    ],
+    "en": [
+     "fire engine",
+     "firetruck"
+    ]
+   }
+  },
+  {
+   "id": "obj-bonde",
+   "group": "transporte",
+   "name": [
+    "Bonde",
+    "Tram"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Mariordo (Mario Roberto Durán Ortiz), some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:VLT_Rio_05_2016_2109.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "nickpursehouse",
+    "url": "https://freesound.org/people/nickpursehouse/sounds/110378/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "bondinho"
+    ],
+    "en": [
+     "streetcar",
+     "trolley",
+     "cable car"
+    ]
+   }
+  },
+  {
+   "id": "obj-violao",
+   "group": "musica",
+   "name": [
+    "Violão",
+    "Guitar"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Gavin Mackintosh, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/gavinmackintosh/8286814511",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "TheScarlettWitch89",
+    "url": "https://freesound.org/people/TheScarlettWitch89/sounds/415534/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": [
+     "acoustic guitar"
+    ]
+   }
+  },
+  {
+   "id": "obj-piano",
+   "group": "musica",
+   "name": [
+    "Piano",
+    "Piano"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Scott Ritchie from Harrisburg, USA, some rights reserved (CC BY 2.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Williams_Allegro_2_88-Key_Hammer_Action_Digital_Piano_(2016-06-25_22.01.41_by_Scott_Ritchie).jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "gunnbladez",
+    "url": "https://freesound.org/people/gunnbladez/sounds/394142/",
+    "lic": "cc-by-nc"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "teclado"
+    ],
+    "en": [
+     "keyboard"
+    ]
+   }
+  },
+  {
+   "id": "obj-tambor",
+   "group": "musica",
+   "name": [
+    "Tambor",
+    "Drum"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Vladimir Morozov, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/27429206@N02/4124370796",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "bigjoedrummer",
+    "url": "https://freesound.org/people/bigjoedrummer/sounds/111653/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "caixa"
+    ],
+    "en": [
+     "snare drum"
+    ]
+   }
+  },
+  {
+   "id": "obj-bateria",
+   "group": "musica",
+   "name": [
+    "Bateria",
+    "Drum kit"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Danel Solabarrieta, some rights reserved (CC BY-SA 2.5)",
+    "url": "https://commons.wikimedia.org/wiki/File:Bateria.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "dr_skitz",
+    "url": "https://freesound.org/people/dr_skitz/sounds/353853/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": [
+     "drums",
+     "drum set"
+    ]
+   }
+  },
+  {
+   "id": "obj-flauta",
+   "group": "musica",
+   "name": [
+    "Flauta",
+    "Flute"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Petar Milošević, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Western_concert_flute_(Yamaha).jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "MTG",
+    "url": "https://freesound.org/people/MTG/sounds/355019/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "flauta transversal"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-violino",
+   "group": "musica",
+   "name": [
+    "Violino",
+    "Violin"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Kamaljith K V, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/kamaljith/851489569",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "MTG",
+    "url": "https://freesound.org/people/MTG/sounds/356430/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": [
+     "fiddle"
+    ]
+   }
+  },
+  {
+   "id": "obj-trompete",
+   "group": "musica",
+   "name": [
+    "Trompete",
+    "Trumpet"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Justin Brockie, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/justinstravels/3432121797",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "MTG",
+    "url": "https://freesound.org/people/MTG/sounds/357882/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-pandeiro",
+   "group": "musica",
+   "name": [
+    "Pandeiro",
+    "Tambourine"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Alno, some rights reserved (CC BY-SA 3.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Pandeiro.JPG",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "badiyev",
+    "url": "https://freesound.org/people/badiyev/sounds/423631/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-gaita",
+   "group": "musica",
+   "name": [
+    "Gaita",
+    "Harmonica"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) David Lofink, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/lofink/415275747",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "georgisound",
+    "url": "https://freesound.org/people/georgisound/sounds/369292/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "gaita de boca"
+    ],
+    "en": [
+     "mouth organ"
+    ]
+   }
+  },
+  {
+   "id": "obj-xilofone",
+   "group": "musica",
+   "name": [
+    "Xilofone",
+    "Xylophone"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Frédérique Voisin-Demery, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/vialbost/9272785557",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "bbatv",
+    "url": "https://freesound.org/people/bbatv/sounds/332932/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "metalofone"
+    ],
+    "en": [
+     "glockenspiel"
+    ]
+   }
+  },
+  {
+   "id": "obj-triangulo",
+   "group": "musica",
+   "name": [
+    "Triângulo",
+    "Triangle"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "Yavor Uzunov, no rights reserved (public domain)",
+    "url": "https://commons.wikimedia.org/wiki/File:Musical_triangle.png",
+    "lic": "pd"
+   },
+   "sound": {
+    "by": "SamuelGremaud",
+    "url": "https://freesound.org/people/SamuelGremaud/sounds/517647",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-sanfona",
+   "group": "musica",
+   "name": [
+    "Sanfona",
+    "Accordion"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Newtown grafitti, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/newtown_grafitti/6120479380",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "fchemotti",
+    "url": "https://freesound.org/people/fchemotti/sounds/255223/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "acordeão",
+     "acordeom"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-saxofone",
+   "group": "musica",
+   "name": [
+    "Saxofone",
+    "Saxophone"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) adil113, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/64884898@N04/5981191122",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "MTG",
+    "url": "https://freesound.org/people/MTG/sounds/359598/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "sax"
+    ],
+    "en": [
+     "sax"
+    ]
+   }
+  },
+  {
+   "id": "obj-guitarra",
+   "group": "musica",
+   "name": [
+    "Guitarra",
+    "Electric guitar"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) GigNroll.com, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/gignroll/15817222911",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "luckylittleraven",
+    "url": "https://freesound.org/people/luckylittleraven/sounds/202331/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "guitarra elétrica"
+    ],
+    "en": [
+     "guitar"
+    ]
+   }
+  },
+  {
+   "id": "obj-maraca",
+   "group": "musica",
+   "name": [
+    "Maraca",
+    "Maraca"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Hannes Grobe, some rights reserved (CC BY 3.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Rattle-mexico_hg.jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "rafash1306",
+    "url": "https://freesound.org/people/rafash1306/sounds/404240/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "maracas",
+     "chocalho"
+    ],
+    "en": [
+     "maracas",
+     "shaker",
+     "rattle"
+    ]
+   }
+  },
+  {
+   "id": "obj-sino",
+   "group": "musica",
+   "name": [
+    "Sino",
+    "Bell"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) E. Dronkert, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/dnet/5769512972",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "genghis attenborough",
+    "url": "http://www.freesound.org/people/genghis%20attenborough/sounds/40154/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "sino da igreja"
+    ],
+    "en": [
+     "church bell"
+    ]
+   }
+  },
+  {
+   "id": "obj-bola",
+   "group": "brincar",
+   "name": [
+    "Bola",
+    "Ball"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) franchise opportunities, some rights reserved (CC BY-SA 2.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Basketball_on_a_court_in_a_gym_(34294599150).jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "cribbler",
+    "url": "https://freesound.org/people/cribbler/sounds/396308",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "bola de basquete",
+     "basquete"
+    ],
+    "en": [
+     "basketball"
+    ]
+   }
+  },
+  {
+   "id": "obj-apito",
+   "group": "brincar",
+   "name": [
+    "Apito",
+    "Whistle"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Laslovarga, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:1992_Referee_whistles_for_football_Laslovarga_(8).jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "tommon",
+    "url": "https://freesound.org/people/tommon/sounds/40754",
+    "lic": "cc-by-nc"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-patinho",
+   "group": "brincar",
+   "name": [
+    "Patinho",
+    "Rubber duck"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Pieter de derde, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:1_Yellow_rubber_duck.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "samplecat",
+    "url": "https://freesound.org/people/samplecat/sounds/11567/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "pato",
+     "patinho de borracha",
+     "pato de borracha"
+    ],
+    "en": [
+     "duck",
+     "ducky",
+     "rubber ducky"
+    ]
+   }
+  },
+  {
+   "id": "obj-tesoura",
+   "group": "brincar",
+   "name": [
+    "Tesoura",
+    "Scissors"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) TaurusEmerald, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Amazon_Basics_Scissors.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "RutgerMuller",
+    "url": "https://freesound.org/people/RutgerMuller/sounds/51164/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-lapis",
+   "group": "brincar",
+   "name": [
+    "Lápis",
+    "Pencil"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) photosteve101, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/42931449@N07/5418395236",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "alberto96",
+    "url": "https://freesound.org/people/alberto96/sounds/394117/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-martelo",
+   "group": "brincar",
+   "name": [
+    "Martelo",
+    "Hammer"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Kszapsza, some rights reserved (CC BY-SA 3.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Carpenter%27s_hammer.JPG",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "Leoni@FS",
+    "url": "https://freesound.org/people/Leoni@FS/sounds/410243/",
+    "lic": "cc-by-nc"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-ziper",
+   "group": "brincar",
+   "name": [
+    "Zíper",
+    "Zipper"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Daniel Oines, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/dno1967b/6963159047",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "Khaoss",
+    "url": "https://freesound.org/people/Khaoss/sounds/94994/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "fecho",
+     "fecho éclair"
+    ],
+    "en": [
+     "zip"
+    ]
+   }
+  },
+  {
+   "id": "obj-camera",
+   "group": "brincar",
+   "name": [
+    "Câmera",
+    "Camera"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "Bautsch, no rights reserved (CC0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Sony.alpha.7IV.G-Master.24-105mm.DSC00141.jpg",
+    "lic": "cc0"
+   },
+   "sound": {
+    "by": "fastson",
+    "url": "https://freesound.org/people/fastson/sounds/99689/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "máquina fotográfica",
+     "câmera fotográfica",
+     "máquina de fotos"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-moeda",
+   "group": "brincar",
+   "name": [
+    "Moeda",
+    "Coin"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "Numizmat 675, no rights reserved (public domain)",
+    "url": "https://commons.wikimedia.org/wiki/File:Brasil_coin_1_real.jpg",
+    "lic": "pd"
+   },
+   "sound": {
+    "by": "dobroide",
+    "url": "https://freesound.org/people/dobroide/sounds/60770/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "dinheiro",
+     "moedas"
+    ],
+    "en": [
+     "money"
+    ]
+   }
+  },
+  {
+   "id": "obj-impressora",
+   "group": "brincar",
+   "name": [
+    "Impressora",
+    "Printer"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) husin.sani, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/9009139@N08/971460930",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "squashy555",
+    "url": "https://freesound.org/people/squashy555/sounds/365838/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [],
+    "en": []
+   }
+  },
+  {
+   "id": "obj-baralho",
+   "group": "brincar",
+   "name": [
+    "Baralho",
+    "Cards"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Eastlake Times, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/eastlaketimes/4819967547",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "VKProduktion",
+    "url": "https://freesound.org/people/VKProduktion/sounds/217502/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "cartas",
+     "carta"
+    ],
+    "en": [
+     "playing cards",
+     "deck of cards"
+    ]
+   }
+  },
+  {
+   "id": "obj-notebook",
+   "group": "brincar",
+   "name": [
+    "Notebook",
+    "Laptop"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Oops4321, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:A_2021_14-inch_Silver_MacBook_Pro.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "AndreasWebdev",
+    "url": "https://freesound.org/people/AndreasWebdev/sounds/257259/",
+    "lic": "cc0"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "computador",
+     "laptop"
+    ],
+    "en": [
+     "computer",
+     "notebook"
+    ]
+   }
+  },
+  {
+   "id": "obj-teclado",
+   "group": "brincar",
+   "name": [
+    "Teclado",
+    "Keyboard"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) GilesMunn, some rights reserved (CC BY-SA 4.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Apple_Magic_Keyboard_Profile.jpg",
+    "lic": "cc-by-sa"
+   },
+   "sound": {
+    "by": "visualasylum",
+    "url": "https://freesound.org/people/visualasylum/sounds/329776/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "teclado de computador"
+    ],
+    "en": [
+     "computer keyboard"
+    ]
+   }
+  },
+  {
+   "id": "obj-furadeira",
+   "group": "brincar",
+   "name": [
+    "Furadeira",
+    "Drill"
+   ],
+   "loud": true,
+   "photo": {
+    "by": "(c) Tool Dude8mm, some rights reserved (CC BY 2.0)",
+    "url": "https://commons.wikimedia.org/wiki/File:Battery_Construction_Cordless_Drill_Edited_2020_(49916988798).jpg",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "kingsrow",
+    "url": "https://freesound.org/people/kingsrow/sounds/425995/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "parafusadeira"
+    ],
+    "en": [
+     "power drill"
+    ]
+   }
+  },
+  {
+   "id": "obj-fitaadesiva",
+   "group": "brincar",
+   "name": [
+    "Fita adesiva",
+    "Tape"
+   ],
+   "loud": false,
+   "photo": {
+    "by": "(c) Emilian Robert Vicol, some rights reserved (CC BY)",
+    "url": "https://www.flickr.com/photos/free-stock/4817475710",
+    "lic": "cc-by"
+   },
+   "sound": {
+    "by": "zerolagtime",
+    "url": "https://freesound.org/people/zerolagtime/sounds/89786/",
+    "lic": "cc-by"
+   },
+   "sure": true,
+   "also": {
+    "pt": [
+     "fita",
+     "durex"
+    ],
+    "en": [
+     "sticky tape",
+     "packing tape"
+    ]
+   }
+  }
+ ]
+}

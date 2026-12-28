@@ -1,9 +1,9 @@
 export default function manifest() {
   return {
     id: "/",
-    name: "Que bicho é esse?",
-    short_name: "Que bicho?",
-    description: "Jogo para ver, ouvir e falar o nome dos animais.",
+    name: "Que som é esse?",
+    short_name: "Que som?",
+    description: "Jogo para ver, ouvir e falar: animais, objetos, cores, números e países.",
     lang: "pt-BR",
     start_url: "/",
     scope: "/",

@@ -7,7 +7,7 @@ import Applause from "@/components/organisms/Applause/Applause";
 import NameReveal from "@/components/molecules/NameReveal/NameReveal";
 import useListening from "@/hooks/useListening";
 import { buildSecondChance, cannotHear, judgeSpeech } from "@/lib/judgeSpeech";
-import { TEXT } from "@/lib/i18n";
+import { TEXT, THEME_TEXT, soundLabel } from "@/lib/i18n";
 import { SPEAK_TEXT } from "@/lib/speakText";
 import styles from "./SpeakTurn.module.css";
 
@@ -20,7 +20,9 @@ const DOUBLE_TAP = 600; // ms
  */
 export default function SpeakTurn({ animal, languageId, settings, sound, speech, round, onMicChange, hasBack, onBack, onNext }) {
   const t = SPEAK_TEXT[languageId];
+  const prompt = THEME_TEXT[languageId][animal.theme].prompt || t.prompt;
   const name = animal.name[languageId];
+  const photo = animal.solvedPhoto || animal.photo;
   const status = round.statusOf(animal.id);
   const [helped, setHelped] = useState(false);
   const [unheard, setUnheard] = useState(false);
@@ -31,7 +33,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
 
   const wordless = cannotHear(animal, languageId);
   const wantsGame = round.judge === "jogo" && !wordless;
-  const mic = useListening(languageId, wantsGame);
+  const mic = useListening(languageId, wantsGame, animal.theme);
   const gameJudges = wantsGame && !mic.problem;
   const busy = mic.phase === "listening" || mic.phase === "checking";
 
@@ -47,7 +49,7 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
     if (unheard) hint = t.unheard;
     else if (together) hint = gameJudges ? t.notYet : t.together;
     else if (round.judge === "jogo" && reason) hint = reason;
-    else if (helped) hint = t.prompt;
+    else if (helped) hint = prompt;
   }
 
   useEffect(() => {
@@ -75,7 +77,8 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
   function toggleSound() {
     mic.cancel();
     speech.hush();
-    if (isPlaying) sound.stop();
+    if (animal.say) speech.speak(animal.say[languageId]);
+    else if (isPlaying) sound.stop();
     else sound.play(animal.sound);
   }
 
@@ -117,10 +120,10 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
 
   return (
     <>
-      {party && <Applause praise={praise} name={name} photo={animal.photo} feathers={round.goalsReached} volume={settings.volume} music={settings.fanfare} speak={speech.speak} onDone={() => setParty(false)} />}
+      {party && <Applause praise={praise} name={name} photo={photo} feathers={round.goalsReached} volume={settings.volume} music={settings.fanfare} speak={speech.speak} onDone={() => setParty(false)} />}
       <div className={styles.sign}>
         <NameReveal
-          question={t.prompt}
+          question={prompt}
           name={name}
           support={languageId === "en" && settings.showPortuguese ? animal.name.pt : null}
           revealed={revealed}
@@ -131,12 +134,12 @@ export default function SpeakTurn({ animal, languageId, settings, sound, speech,
 
       {/* Lugares fixos: som, resposta, nome. Microfone, botões do adulto e elogio dividem o do meio. */}
       <div className={styles.turn}>
-        <Button variant="sunny" className={styles.sound} disabled={!animal.sound} aria-label={isPlaying ? t.stopSound : t.hearSound} aria-pressed={isPlaying} rippling={isPlaying} onClick={toggleSound}>
+        <Button variant="sunny" className={styles.sound} disabled={!animal.sound && !(animal.say && speech.available)} aria-label={soundLabel(animal, languageId, isPlaying)} aria-pressed={isPlaying} rippling={isPlaying} onClick={toggleSound}>
           <Icon name={isPlaying ? "stop" : "sound"} />
         </Button>
 
         <div className={styles.answer}>
-          {done && <p role="status" className={styles.praise}><img src={animal.photo} alt="" className={styles.sticker} /> {praise}</p>}
+          {done && <p role="status" className={styles.praise}><img src={photo} alt="" className={styles.sticker} /> {praise}</p>}
           {!done && gameJudges && (
             <Button
               variant={mic.phase === "idle" ? "primary" : "soft"}

@@ -9,12 +9,12 @@ import { isSupported, listen, loadEngine } from "@/lib/speechEngine";
  * problem: null, "mic" (negado ou sem microfone) ou "engine" (o motor não abriu).
  * Fecha o microfone ao sair da tela. `enabled` falso não baixa nada.
  */
-export default function useListening(languageId, enabled) {
+export default function useListening(languageId, enabled, theme) {
   const [phase, setPhase] = useState("loading");
   const [problem, setProblem] = useState(null);
   const active = useRef(null);
   const ring = useRef(null);
-  const grammar = useMemo(() => buildGrammar(languageId), [languageId]);
+  const grammar = useMemo(() => buildGrammar(languageId, theme), [languageId, theme]);
 
   useEffect(() => {
     if (!enabled) return undefined;

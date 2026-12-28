@@ -10,9 +10,9 @@ const andika = Andika({ subsets: ["latin"], weight: ["400", "700"], variable: "-
 const title = Bagel_Fat_One({ subsets: ["latin"], weight: "400", variable: "--font-title" });
 
 export const metadata = {
-  title: "Que bicho é esse?",
-  description: "Jogo calmo para ver, ouvir e falar o nome dos animais.",
-  appleWebApp: { capable: true, title: "Que bicho?" },
+  title: "Que som é esse?",
+  description: "Jogo calmo para ver, ouvir e falar: animais, objetos, cores, números e países.",
+  appleWebApp: { capable: true, title: "Que som?" },
   icons: { apple: "/icones/icone-192.png" },
 };
 

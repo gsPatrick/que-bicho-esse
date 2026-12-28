@@ -97,6 +97,61 @@ const Tulips = () => (
 const Sun = ({ fill = "#f4b04a" }) => <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill={fill} /></svg>;
 const Cloud = () => <svg viewBox="0 0 200 90"><path fill="#fffdf7" d="M30 86Q4 84 6 62t30-22Q42 8 78 10q26 0 36 24 34-12 48 16 32 0 32 20-2 18-32 16z" /></svg>;
 
+const House = () => (
+  <svg viewBox="0 0 200 180">
+    <path fill="#fbeed3" d="M30 84h140v96H30z" /><path fill="#b8503a" d="M10 92 100 16l90 76-12 12-78-64-78 64z" /><path fill="#8a5a36" d="M134 24h22v44l-22-18z" />
+    <path fill="#23693f" d="M84 120h36v60H84z" /><circle cx="112" cy="152" r="4" fill="#f8d660" /><path fill="#86c6ef" d="M44 106h28v28H44zM132 106h28v28h-28z" />
+  </svg>
+);
+const Toys = () => (
+  <svg viewBox="0 0 220 120">
+    <path fill="#2268c4" d="M10 66h54v54H10z" /><path fill="#f7cf2e" d="M66 66h54v54H66z" /><path fill="#d8322f" d="M38 10h54v54H38z" />
+    <circle cx="170" cy="78" r="42" fill="#fffdf7" /><path fill="#2f9d4a" d="M170 36a42 42 0 0 1 36 21q-22 14-36 21z" /><path fill="#f0842a" d="M170 120a42 42 0 0 1-36-21q22-14 36-21z" />
+  </svg>
+);
+const Pencils = () => (
+  <svg viewBox="0 0 200 190">
+    {[["#d8322f", 14, 40], ["#f7cf2e", 60, 10], ["#2268c4", 106, 28], ["#2f9d4a", 152, 52]].map(([fill, x, y]) => (
+      <g key={fill}><path fill={fill} d={`M${x} ${y + 40}h36V190h-36z`} /><path fill="#f3d9b1" d={`M${x} ${y + 41}l18-40 18 40z`} /><path fill={fill} d={`M${x + 11} ${y + 16}l7-15 7 15z`} /></g>
+    ))}
+  </svg>
+);
+const Paint = () => (
+  <svg viewBox="0 0 210 110">
+    <path fill="#c9d0d6" d="M10 30h80l-6 80H16z" /><ellipse cx="50" cy="30" rx="40" ry="12" fill="#7a3fa6" /><path fill="#7a3fa6" d="M22 32h14v34q-7 10-14 0z" />
+    <path fill="#dfe4e8" d="M116 40h80l-6 70h-68z" /><ellipse cx="156" cy="40" rx="40" ry="12" fill="#f0842a" /><path fill="#f0842a" d="M166 44h14v28q-7 10-14 0z" />
+  </svg>
+);
+const Rainbow = () => (
+  <svg viewBox="0 0 200 104" fill="none" strokeWidth="13">
+    {["#d8322f", "#f0842a", "#f7cf2e", "#2f9d4a", "#2268c4", "#7a3fa6"].map((stroke, i) => <path key={stroke} stroke={stroke} d={`M${8 + i * 13} 104a${92 - i * 13} ${92 - i * 13} 0 0 1 ${184 - i * 26} 0`} />)}
+  </svg>
+);
+const Tower = () => (
+  <svg viewBox="0 0 150 200">
+    <path fill="#d8322f" d="M0 140h62v60H0z" /><path fill="#f7cf2e" d="M64 140h62v60H64z" /><path fill="#2f9d4a" d="M30 78h62v60H30z" /><path fill="#2268c4" d="M34 16h62v60H34z" />
+    <g fill="none" stroke="#fffdf7" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"><path d="M58 32l10-6v40M50 98q12-12 22-2t-20 28h24M20 156h22l-14 14q18 0 14 14-8 12-24 4M106 188v-36l-22 24h30" /></g>
+  </svg>
+);
+const Abacus = () => (
+  <svg viewBox="0 0 200 130">
+    <path fill="#8a5a36" d="M8 0h14v130H8zM178 0h14v130h-14zM8 116h184v14H8zM8 0h184v12H8z" /><path stroke="#c9a97c" strokeWidth="4" d="M22 38h156M22 66h156M22 94h156" />
+    {[["#d8322f", 38, 3], ["#f7cf2e", 66, 5], ["#2268c4", 94, 4]].map(([fill, y, n]) => Array.from({ length: n }, (_, i) => <circle key={`${y}-${i}`} cx={38 + i * 23} cy={y} r="11" fill={fill} />))}
+  </svg>
+);
+const Globe = () => (
+  <svg viewBox="0 0 160 200">
+    <path fill="#8a5a36" d="M44 186h72v14H44zM74 160h12v30H74z" /><path fill="none" stroke="#cf9d25" strokeWidth="9" d="M112 20a72 72 0 1 1-90 104" />
+    <circle cx="76" cy="84" r="60" fill="#5fb0dc" /><path fill="#6fb072" d="M50 38q24-12 34 2t-10 22-6 18-22-4-14-20q4-12 18-18zM96 70q22-10 34 4 4 26-14 44-16 4-16-16t-4-32zM52 96q16-2 22 12t-10 28q-22-10-24-26z" />
+  </svg>
+);
+const Suitcase = () => (
+  <svg viewBox="0 0 190 120">
+    <path fill="none" stroke="#7d3022" strokeWidth="10" d="M66 32V8h58v24" /><rect x="6" y="28" width="178" height="92" rx="14" fill="#c9683f" /><path fill="#7d3022" d="M36 28h12v92H36zM142 28h12v92h-12z" />
+    <circle cx="80" cy="64" r="16" fill="#f7cf2e" /><path fill="#fffdf7" d="M100 78h32v24h-32z" /><path fill="#d8322f" d="M100 78h11v24h-11z" />
+  </svg>
+);
+
 /* Bordas recortadas, 2000 de largura: colinas, copas, ondas e capim. */
 const hills = (n, high, low) => {
   const step = 2000 / n;
@@ -120,6 +175,10 @@ export const HABITATS = {
   mar: { far: arcs(20, 44, 10), near: arcs(28, 44, 14), tall: Lighthouse, low: Boat, sky: <Cloud /> },
   repteis: { far: hills(9, 26, 36), near: blades(90), tall: Reeds, low: Lotus, sky: <Sun fill="#f7d774" /> },
   insetos: { far: LONG, near: blades(80), tall: Daisies, low: Tulips, sky: <Sun fill="#f8c46a" /> },
+  objetos: { far: LONG, near: HILLS, tall: House, low: Toys, sky: <Sun /> },
+  cores: { far: hills(7, 20, 44), near: HILLS, tall: Pencils, low: Paint, sky: <Rainbow /> },
+  numeros: { far: LONG, near: arcs(20, -40, 40), tall: Tower, low: Abacus, sky: <Cloud /> },
+  paises: { far: hills(9, 12, 44), near: HILLS, tall: Globe, low: Suitcase, sky: <Cloud /> },
   todos: { far: LONG, near: HILLS, tall: Pines, low: Tulips, sky: <Sun fill="#f7cf6b" /> },
 };
 
@@ -136,5 +195,9 @@ export const DRIFTS = {
   mar: { Shape: Bubble, colors: ["#a7dbe0", "#fffdf7", "#7cc3c9"], rise: true },
   repteis: { Shape: Petal, colors: ["#e79aa4", "#f2b9bb", "#5f9141"] },
   insetos: { Shape: Petal, colors: ["#d65f6d", "#f0b23c", "#fffaf0"] },
+  objetos: { Shape: Petal, colors: ["#d8322f", "#f7cf2e", "#2268c4"] },
+  cores: { Shape: Petal, colors: ["#d8322f", "#f0842a", "#f7cf2e", "#2f9d4a", "#2268c4", "#7a3fa6"] },
+  numeros: { Shape: Bubble, colors: ["#b9c6ea", "#f7cf2e", "#fffdf7"], rise: true },
+  paises: { Shape: Leaf, colors: ["#5fa779", "#f0b23c", "#5fb0dc"] },
   todos: { Shape: Leaf, colors: ["#d9614a", "#f0b23c", "#2c6b4b"] },
 };

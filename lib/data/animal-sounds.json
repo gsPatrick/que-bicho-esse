@@ -1,0 +1,1296 @@
+{
+ "coelho": {
+  "kind": "movimento",
+  "by": "kessir",
+  "url": "http://www.freesound.org/people/kessir/sounds/386007/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "coelho batendo a pata no chão"
+ },
+ "hamster": {
+  "kind": "voz",
+  "by": "Olivaque",
+  "url": "http://www.freesound.org/people/Olivaque/sounds/181426/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "hamster dormindo, ronco baixinho"
+ },
+ "bufalo": {
+  "kind": "voz",
+  "by": "(c) Ashwin A, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/249871642",
+  "lic": "cc-by",
+  "sure": true,
+  "note": ""
+ },
+ "lhama": {
+  "kind": "voz",
+  "by": "(c) Simón Pla García, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/202306678",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "gravação de guanaco, parente selvagem da lhama"
+ },
+ "alpaca": {
+  "kind": "voz",
+  "by": "(c) Misha Zitser, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/127623070",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "pavao": {
+  "kind": "voz",
+  "by": "(c) Krishnakumar SD, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/301979731",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "codorna": {
+  "kind": "voz",
+  "by": "(c) Ирина Скороходова, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/288110900",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "faisao": {
+  "kind": "voz",
+  "by": "(c) Phil Kahler, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/216574699",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "rato": {
+  "kind": "voz",
+  "by": "Zabuhailo",
+  "url": "http://www.freesound.org/people/Zabuhailo/sounds/143125/",
+  "lic": "CC0",
+  "sure": true,
+  "note": ""
+ },
+ "camundongo": {
+  "kind": "voz",
+  "by": "(c) Michelle Colpus, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/57696614",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "quem gravou ouviu os guinchos sem ver o animal; pode haver ave ao fundo"
+ },
+ "furao": {
+  "kind": "voz",
+  "by": "(c) rob1965, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/164090843",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "gravação de tourão (Mustela putorius), ancestral do furão"
+ },
+ "chinchila": {
+  "kind": "ambiente",
+  "by": "(c) Rigoberto Yáñez, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/250599061",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "noite em Illapel, Chile, região onde vivem chinchilas (corujas ao fundo)"
+ },
+ "camelo": {
+  "kind": "voz",
+  "by": "Erdie",
+  "url": "http://www.freesound.org/people/Erdie/sounds/57181/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": ""
+ },
+ "dromedario": {
+  "kind": "voz",
+  "by": "J.P Longre, S. Mercier, M. Harry, P. Louisons, C. Ferry, G. Muys, K. Lens, B. Picard, V. Sandrilli, H. Van Hoeven, L. Rodriguez, B. Couderc",
+  "url": "https://commons.wikimedia.org/wiki/File:Cri_du_chameau.wav",
+  "lic": "CC BY-SA 3.0",
+  "sure": true,
+  "note": "",
+  "loud": true
+ },
+ "iaque": {
+  "kind": "ambiente",
+  "by": "ciccarelli",
+  "url": "http://www.freesound.org/people/ciccarelli/sounds/135447/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "vento de montanha"
+ },
+ "rena": {
+  "kind": "ambiente",
+  "by": "(c) Lukas Lattwein, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/136132660",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "riacho e ave no parque Abisko, Lapônia"
+ },
+ "patomandarim": {
+  "kind": "voz",
+  "by": "(c) Emty, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/201492335",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "marreco": {
+  "kind": "voz",
+  "by": "(c) Igor Kim, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/261738763",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "ema": {
+  "kind": "ambiente",
+  "by": "(c) Pedro Giannotti, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/388756827",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "campo do cerrado goiano, com ave ao fundo"
+ },
+ "minhoca": {
+  "kind": "ambiente",
+  "by": "Mjeno",
+  "url": "http://www.freesound.org/people/Mjeno/sounds/405135/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "folhas caindo no chão da floresta"
+ },
+ "girafa": {
+  "kind": "voz",
+  "by": "Anton Baotic, Florian Sicks and Angela S. Stoeger",
+  "url": "https://commons.wikimedia.org/wiki/File:Giraffe_Hum.oga",
+  "lic": "CC BY-SA 4.0",
+  "sure": false,
+  "note": "zumbido noturno, muito grave: melhor com fone ou caixa de som"
+ },
+ "rinoceronte": {
+  "kind": "ambiente",
+  "by": "no rights reserved",
+  "url": "https://www.inaturalist.org/observations/179409001",
+  "lic": "cc0",
+  "sure": true,
+  "note": "mata no Quênia, com ave"
+ },
+ "leopardo": {
+  "kind": "voz",
+  "by": "(c) Dewald du Plessis, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/79037869",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "",
+  "loud": true
+ },
+ "guepardo": {
+  "kind": "voz",
+  "by": "(с) Jocele, някои права запазени (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/298525215",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "orangotango": {
+  "kind": "voz",
+  "by": "Lameira A, Hardus M, Bartlett A, Shumaker R, Wich S, Menken S",
+  "url": "https://commons.wikimedia.org/wiki/File:Speech-Like-Rhythm-in-a-Voiced-and-Voiceless-Orangutan-Call-pone.0116136.s001.oga",
+  "lic": "CC BY 4.0",
+  "sure": true,
+  "note": "orangotango Tilda, de zoológico"
+ },
+ "lemure": {
+  "kind": "voz",
+  "by": "(c) Cédric de Foucault, some rights reserved (CC BY-NC-SA)",
+  "url": "https://www.inaturalist.org/observations/370715577",
+  "lic": "cc-by-nc-sa",
+  "sure": true,
+  "note": ""
+ },
+ "suricato": {
+  "kind": "voz",
+  "by": "(c) 彭啟賢, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/190485568",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "javaliafricano": {
+  "kind": "ambiente",
+  "by": "(c) Charles Hopkins, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/105838827",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "savana de Mopani, com pomba e insetos"
+ },
+ "gnu": {
+  "kind": "voz",
+  "by": "(c) naturalist152529, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/366416882",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "gazela": {
+  "kind": "ambiente",
+  "by": "(c) maximion, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/135622157",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "savana de Masai Mara, com ave"
+ },
+ "impala": {
+  "kind": "voz",
+  "by": "(c) Sascha Schumann, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/278780193",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "antilope": {
+  "kind": "voz",
+  "by": "(c) sunewessels, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/103086096",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "gravação de cudu (Tragelaphus strepsiceros)"
+ },
+ "bichopreguica": {
+  "kind": "voz",
+  "by": "(c) Cameron Eckert, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/41804679",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "tamandua": {
+  "kind": "voz",
+  "by": "(c) Nereston (Nelinho) Camargo, alguns direitos reservados (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/250327566",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "filhote"
+ },
+ "tatu": {
+  "kind": "movimento",
+  "by": "(c) Becky Brenner, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/113275197",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "tatu procurando comida nas folhas"
+ },
+ "anta": {
+  "kind": "voz",
+  "by": "(c) Mike Melton, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/256456679",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "anta-centro-americana, parente próxima"
+ },
+ "mandril": {
+  "kind": "voz",
+  "by": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/139519602",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "jaguatirica": {
+  "kind": "voz",
+  "by": "(c) AngelaTerán Pericón, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/201378317",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "som fraco, com ruído de fundo"
+ },
+ "quati": {
+  "kind": "voz",
+  "by": "(c) Rogerio Dias, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/83802498",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "ocapi": {
+  "kind": "ambiente",
+  "by": "(c) Daniel Alempijevic, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/389265738",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "noite na floresta do Congo (insetos e coruja)"
+ },
+ "mangusto": {
+  "kind": "voz",
+  "by": "(c) Simon Attwood, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/248987478",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mangusto-listrado"
+ },
+ "caracal": {
+  "kind": "voz",
+  "by": "(c) GBenavidesV, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/342119586",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "ouvido à noite, som fraco"
+ },
+ "puma": {
+  "kind": "voz",
+  "by": "(c) Joanne Siderius, alguns direitos reservados (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/120741843",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "javali": {
+  "kind": "voz",
+  "by": "no rights reserved",
+  "url": "https://www.inaturalist.org/observations/118517713",
+  "lic": "cc0",
+  "sure": true,
+  "note": ""
+ },
+ "panda": {
+  "kind": "voz",
+  "by": "Mizunoryu",
+  "url": "https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg",
+  "lic": "Public domain",
+  "sure": true,
+  "note": ""
+ },
+ "pandavermelho": {
+  "kind": "voz",
+  "by": "Mizunoryu",
+  "url": "https://commons.wikimedia.org/wiki/File:Red_panda_twittering.ogg",
+  "lic": "Public domain",
+  "sure": true,
+  "note": ""
+ },
+ "canguru": {
+  "kind": "voz",
+  "by": "(c) lauren leviston, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/90234031",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "tosses baixinhas de um macho adulto (canguru-cinzento)"
+ },
+ "lince": {
+  "kind": "voz",
+  "by": "(c) Rich Russell, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/222652480",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "lince-do-canadá"
+ },
+ "alce": {
+  "kind": "voz",
+  "by": "(c) Linda Lötjönen, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/228107348",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "fêmea"
+ },
+ "ourico": {
+  "kind": "voz",
+  "by": "(c) Benjamin Schmid, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/177352399",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "filhotes"
+ },
+ "castor": {
+  "kind": "voz",
+  "by": "(c) Brett Groves, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/237035106",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "filhotes chamando e roendo galhos"
+ },
+ "texugo": {
+  "kind": "voz",
+  "by": "(c) T QI, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/339015405",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "gamba": {
+  "kind": "voz",
+  "by": "(c) Rodríguez Viky, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/196393783",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "sem descrição do som na fonte"
+ },
+ "jaritataca": {
+  "kind": "voz",
+  "by": "(c) ajadewitt, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/93150248",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "marmota": {
+  "kind": "voz",
+  "by": "(c) roby, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/177467552",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "lontra": {
+  "kind": "voz",
+  "by": "(c) Shelia Hargis, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/236163370",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "ariranha": {
+  "kind": "voz",
+  "by": "(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/216574960",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "lobogura": {
+  "kind": "voz",
+  "by": "(c) El galpon De Toto, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/308215642",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "porcoespinho": {
+  "kind": "voz",
+  "by": "(c) Betty Bastai, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/144990062",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "porco-espinho norte-americano"
+ },
+ "cutia": {
+  "kind": "voz",
+  "by": "(c) Josselyn Albarracin, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/415645570",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "paca": {
+  "kind": "voz",
+  "by": "(c) eugenezakharov, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/348122902",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "doninha": {
+  "kind": "voz",
+  "by": "(c) Олександр Гриб, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/311090270",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "doninha trinando sob uma pedra; som baixo"
+ },
+ "lebre": {
+  "kind": "voz",
+  "by": "(c) Catmaove, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/196104539",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "sem descrição do som na fonte",
+  "loud": true
+ },
+ "toupeira": {
+  "kind": "voz",
+  "by": "(c) William J. Deml, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/136169815",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "toupeira norte-americana"
+ },
+ "coiote": {
+  "kind": "voz",
+  "by": "(c) jpkey, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/184213909",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "ursopolar": {
+  "kind": "ambiente",
+  "by": "corkob",
+  "url": "http://www.freesound.org/people/corkob/sounds/392647/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "ondas do mar"
+ },
+ "diabodatasmania": {
+  "kind": "voz",
+  "by": "(c) Dmitriy Gusak, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/363933020",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "rosnado; volume suavizado",
+  "loud": true
+ },
+ "ornitorrinco": {
+  "kind": "ambiente",
+  "by": "(c) kath_wilson_forager, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/245401621",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "riacho onde o ornitorrinco foi visto"
+ },
+ "tubarao": {
+  "kind": "ambiente",
+  "by": "wjoojoo",
+  "url": "http://www.freesound.org/people/wjoojoo/sounds/258376/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "ondas ouvidas debaixo d'água"
+ },
+ "tubaraobranco": {
+  "kind": "ambiente",
+  "by": "wjoojoo",
+  "url": "http://www.freesound.org/people/wjoojoo/sounds/258376/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "ondas ouvidas debaixo d'água"
+ },
+ "tubaraomartelo": {
+  "kind": "ambiente",
+  "by": "digifishmusic",
+  "url": "http://www.freesound.org/people/digifishmusic/sounds/45435/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "estalos do fundo do mar"
+ },
+ "tubaraobaleia": {
+  "kind": "ambiente",
+  "by": "digifishmusic",
+  "url": "http://www.freesound.org/people/digifishmusic/sounds/68312/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "bolhas de mergulhador debaixo d'água"
+ },
+ "tartarugamarinha": {
+  "kind": "movimento",
+  "by": "Philippe Kurlapski",
+  "url": "https://commons.wikimedia.org/wiki/File:Dermochelys_coriacea_001.ogg",
+  "lic": "CC BY 2.5",
+  "sure": true,
+  "note": "respiração de tartaruga-de-couro na praia, pondo ovos"
+ },
+ "polvo": {
+  "kind": "ambiente",
+  "by": "(c) Loïc ANDRE, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/409529091",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mergulho onde o polvo foi visto"
+ },
+ "lula": {
+  "kind": "movimento",
+  "by": "(c) Liam Ragan, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/269138070",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "lula soltando jatos de água",
+  "loud": true
+ },
+ "sepia": {
+  "kind": "ambiente",
+  "by": "(c) Loïc ANDRE, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/409529091",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mergulho no mar"
+ },
+ "aguaviva": {
+  "kind": "ambiente",
+  "by": "klankbeeld",
+  "url": "http://www.freesound.org/people/klankbeeld/sounds/267245/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "onda ouvida debaixo d'água"
+ },
+ "estreladomar": {
+  "kind": "ambiente",
+  "by": "hmilleo",
+  "url": "http://www.freesound.org/people/hmilleo/sounds/425074/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "ondas na praia"
+ },
+ "cavalomarinho": {
+  "kind": "ambiente",
+  "by": "(c) Zuleyma Marjorie, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/346134340",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mergulho onde o cavalo-marinho foi visto"
+ },
+ "caranguejo": {
+  "kind": "movimento",
+  "by": "(c) emma reader-lee, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/119893121",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "muitos caranguejos andando"
+ },
+ "siri": {
+  "kind": "movimento",
+  "by": "(c) Squidpastry, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/182275752",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "siri borbulhando"
+ },
+ "lagosta": {
+  "kind": "ambiente",
+  "by": "digifishmusic",
+  "url": "http://www.freesound.org/people/digifishmusic/sounds/45435/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "estalos do fundo do mar"
+ },
+ "camarao": {
+  "kind": "movimento",
+  "by": "(c) Klaus Riede, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/97245283",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "estalos das pinças do camarão-pistola, no mar"
+ },
+ "peixepalhaco": {
+  "kind": "ambiente",
+  "by": "(c) Stephen, some rights reserved (CC BY-NC-SA)",
+  "url": "https://www.inaturalist.org/observations/96956170",
+  "lic": "cc-by-nc-sa",
+  "sure": true,
+  "note": "estalos no recife"
+ },
+ "peixecirurgiao": {
+  "kind": "ambiente",
+  "by": "digifishmusic",
+  "url": "http://www.freesound.org/people/digifishmusic/sounds/45435/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "estalos do fundo do mar"
+ },
+ "baiacu": {
+  "kind": "ambiente",
+  "by": "wjoojoo",
+  "url": "http://www.freesound.org/people/wjoojoo/sounds/258376/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "ondas ouvidas debaixo d'água"
+ },
+ "arraia": {
+  "kind": "ambiente",
+  "by": "(c) shaineareilly, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/282803895",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "água onde a arraia foi vista"
+ },
+ "raiamanta": {
+  "kind": "ambiente",
+  "by": "(c) gperks, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/286137530",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "água onde outra raia foi vista"
+ },
+ "moreia": {
+  "kind": "ambiente",
+  "by": "(c) anagonzalezcieza, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/298239560",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mergulho no mar"
+ },
+ "ouricodomar": {
+  "kind": "ambiente",
+  "by": "penetrermind",
+  "url": "http://www.freesound.org/people/penetrermind/sounds/405459/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "ondas do mar"
+ },
+ "anemona": {
+  "kind": "ambiente",
+  "by": "digifishmusic",
+  "url": "http://www.freesound.org/people/digifishmusic/sounds/68312/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "bolhas de mergulhador debaixo d'água"
+ },
+ "coral": {
+  "kind": "ambiente",
+  "by": "(c) Stephen, some rights reserved (CC BY-NC-SA)",
+  "url": "https://www.inaturalist.org/observations/96956170",
+  "lic": "cc-by-nc-sa",
+  "sure": true,
+  "note": "estalos no recife"
+ },
+ "morsa": {
+  "kind": "movimento",
+  "by": "Colleen Reichmuth, Ole Næsbye Larsen",
+  "url": "https://zenodo.org/records/4253374",
+  "lic": "cc0",
+  "sure": true,
+  "note": "palmas com as nadadeiras, debaixo d'água",
+  "loud": true
+ },
+ "beluga": {
+  "kind": "voz",
+  "by": "NOAA Fisheries (Castellote)",
+  "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean",
+  "lic": "Public domain",
+  "sure": true,
+  "note": ""
+ },
+ "peixeboi": {
+  "kind": "ambiente",
+  "by": "corolusavellana",
+  "url": "http://www.freesound.org/people/corolusavellana/sounds/271897/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "rio ouvido debaixo d'água"
+ },
+ "elefantemarinho": {
+  "kind": "voz",
+  "by": "no rights reserved",
+  "url": "https://www.inaturalist.org/observations/328858513",
+  "lic": "cc0",
+  "sure": true,
+  "note": ""
+ },
+ "peixeleao": {
+  "kind": "ambiente",
+  "by": "(c) anagonzalezcieza, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/298239560",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mergulho onde um peixe parente foi visto"
+ },
+ "barracuda": {
+  "kind": "ambiente",
+  "by": "wjoojoo",
+  "url": "http://www.freesound.org/people/wjoojoo/sounds/258376/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "ondas ouvidas debaixo d'água"
+ },
+ "atum": {
+  "kind": "ambiente",
+  "by": "hmilleo",
+  "url": "http://www.freesound.org/people/hmilleo/sounds/425072/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "mar"
+ },
+ "caranguejoeremita": {
+  "kind": "voz",
+  "by": "no rights reserved",
+  "url": "https://www.inaturalist.org/observations/416598065",
+  "lic": "cc0",
+  "sure": false,
+  "note": "chiados; sem descrição na fonte"
+ },
+ "tartaruga": {
+  "kind": "voz",
+  "by": "(c) southwestwanderer, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/224280307",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "jabuti-do-deserto grunhindo na toca, com pomba ao fundo"
+ },
+ "jabuti": {
+  "kind": "voz",
+  "by": "(c) eugenezakharov, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/160751051",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "tartarugagigante": {
+  "kind": "voz",
+  "by": "(c) Daniel Arias Cruzatty, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/123028634",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "iguana": {
+  "kind": "ambiente",
+  "by": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/110347006",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "floresta na Costa Rica, com ave"
+ },
+ "iguanamarinha": {
+  "kind": "ambiente",
+  "by": "hmilleo",
+  "url": "http://www.freesound.org/people/hmilleo/sounds/425073/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "ondas na praia"
+ },
+ "camaleao": {
+  "kind": "ambiente",
+  "by": "(c) Jono, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/391681729",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "mata seca no Quênia, com ave"
+ },
+ "crocodilo": {
+  "kind": "voz",
+  "by": "(c) David White, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/225683397",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "fêmea de crocodilo-de-água-salgada"
+ },
+ "gavial": {
+  "kind": "ambiente",
+  "by": "(c) Amaël Borzée, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/271679886",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mata de Chitwan, Nepal, região de rio onde vivem gaviais, com ave"
+ },
+ "dragaodecomodo": {
+  "kind": "voz",
+  "by": "(c) Gregory Askew, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/74917561",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "sopro de um varano menor (Varanus griseus), parente próximo"
+ },
+ "dragaobarbudo": {
+  "kind": "ambiente",
+  "by": "(c) vinci1000, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/407185693",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "interior da Austrália, com ave"
+ },
+ "teiu": {
+  "kind": "ambiente",
+  "by": "(c) Gabriel Völker Lacerda, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/40123585",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "cerrado de Brasília, com ave"
+ },
+ "jiboia": {
+  "kind": "ambiente",
+  "by": "digifishmusic",
+  "url": "http://www.freesound.org/people/digifishmusic/sounds/38646/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "folhas caindo na floresta tropical"
+ },
+ "sucuri": {
+  "kind": "ambiente",
+  "by": "volivieri",
+  "url": "http://www.freesound.org/people/volivieri/sounds/241995/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "lagoa na Amazônia peruana"
+ },
+ "piton": {
+  "kind": "movimento",
+  "by": "(c) Suzanne Muzic, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/227149448",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "escamas de píton-australiana arrastando no telhado"
+ },
+ "naja": {
+  "kind": "ambiente",
+  "by": "(c) binitakafle, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/247893877",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mata no Nepal, com insetos"
+ },
+ "cobracoral": {
+  "kind": "ambiente",
+  "by": "samwd",
+  "url": "http://www.freesound.org/people/samwd/sounds/414411/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "entardecer na mata brasileira"
+ },
+ "jararaca": {
+  "kind": "movimento",
+  "by": "(c) samuelava, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/335001206",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "urutu (jararaca) vibrando o rabo"
+ },
+ "cobraverde": {
+  "kind": "ambiente",
+  "by": "volivieri",
+  "url": "http://www.freesound.org/people/volivieri/sounds/241994/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "mata e lagoa na Amazônia peruana"
+ },
+ "cobradomilho": {
+  "kind": "ambiente",
+  "by": "nickyg11p",
+  "url": "http://www.freesound.org/people/nickyg11p/sounds/390849/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "folhas ao vento"
+ },
+ "salamandra": {
+  "kind": "ambiente",
+  "by": "dankri2",
+  "url": "http://www.freesound.org/people/dankri2/sounds/394304/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "riacho pequeno"
+ },
+ "axolote": {
+  "kind": "ambiente",
+  "by": "wjoojoo",
+  "url": "http://www.freesound.org/people/wjoojoo/sounds/255418/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "riacho ouvido debaixo d'água"
+ },
+ "tritao": {
+  "kind": "ambiente",
+  "by": "psnflute1984",
+  "url": "http://www.freesound.org/people/psnflute1984/sounds/220714/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "beira de lago"
+ },
+ "ra": {
+  "kind": "voz",
+  "by": "(c) Shumik A, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/421401431",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "rã-comum europeia, em coro"
+ },
+ "sapoflecha": {
+  "kind": "voz",
+  "by": "(c) zeres Cubilla, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/69145557",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "raolhosvermelhos": {
+  "kind": "voz",
+  "by": "(c) Chris Harrison, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/306312733",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "outras pererecas ao fundo"
+ },
+ "sapoboi": {
+  "kind": "voz",
+  "by": "(c) silviolamothe, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/199104723",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "lagarto": {
+  "kind": "ambiente",
+  "by": "(c) Močiliak Filip, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/333319444",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "campo onde os lagartos foram vistos, com aves"
+ },
+ "basilisco": {
+  "kind": "ambiente",
+  "by": "(c) Motmot Project Costa Rica, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/12638503",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "água na floresta da Costa Rica"
+ },
+ "monstrodegila": {
+  "kind": "ambiente",
+  "by": "no rights reserved",
+  "url": "https://www.inaturalist.org/observations/295862281",
+  "lic": "cc0",
+  "sure": true,
+  "note": "noite no deserto do Arizona, com ave"
+ },
+ "diaboespinhoso": {
+  "kind": "ambiente",
+  "by": "(c) cyndastorm, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/364551041",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "interior seco da Austrália, com ave"
+ },
+ "borboleta": {
+  "kind": "movimento",
+  "by": "toiletrolltube",
+  "url": "http://www.freesound.org/people/toiletrolltube/sounds/191245/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "asas da borboleta batendo"
+ },
+ "borboletaazul": {
+  "kind": "ambiente",
+  "by": "cvp1965",
+  "url": "http://www.freesound.org/people/cvp1965/sounds/171650/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "campo com aves e abelhas"
+ },
+ "joaninha": {
+  "kind": "ambiente",
+  "by": "Maxyspb",
+  "url": "http://www.freesound.org/people/Maxyspb/sounds/427085/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "aves na mata"
+ },
+ "formiga": {
+  "kind": "voz",
+  "by": "130221",
+  "url": "http://www.freesound.org/people/130221/sounds/140327/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "som de uma única formiga, amplificado"
+ },
+ "gafanhoto": {
+  "kind": "voz",
+  "by": "(c) Leonard Spohr, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/391413016",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "libelula": {
+  "kind": "ambiente",
+  "by": "FractalStudios",
+  "url": "http://www.freesound.org/people/FractalStudios/sounds/363112/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "beira de lago, com grilo"
+ },
+ "louvadeus": {
+  "kind": "movimento",
+  "by": "(c) ingester, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/185859796",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "louva-a-deus esfregando as asas"
+ },
+ "besouro": {
+  "kind": "voz",
+  "by": "(c) alexcm, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/169143050",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "besourorinoceronte": {
+  "kind": "voz",
+  "by": "(c) NihilEvo, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/407451959",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ },
+ "vagalume": {
+  "kind": "ambiente",
+  "by": "thebigracket",
+  "url": "http://www.freesound.org/people/thebigracket/sounds/101858/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "noite com grilos"
+ },
+ "mariposa": {
+  "kind": "voz",
+  "by": "(c) Shumik A, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/244114635",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "mariposa-caveira"
+ },
+ "lagarta": {
+  "kind": "movimento",
+  "by": "(c) ED, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/211653116",
+  "lic": "cc-by-nc",
+  "sure": false,
+  "note": "lagartas comendo; som fraco e com ruído"
+ },
+ "vespa": {
+  "kind": "movimento",
+  "by": "(c) Grete Pasch, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/241956382",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "zumbido das asas"
+ },
+ "mamangava": {
+  "kind": "movimento",
+  "by": "(c) Jennifer Rosebrock, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/306433608",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "zumbido das asas"
+ },
+ "barata": {
+  "kind": "voz",
+  "by": "Grinkod",
+  "url": "https://commons.wikimedia.org/wiki/File:Tarakan.ogg",
+  "lic": "CC BY-SA 3.0",
+  "sure": true,
+  "note": "barata-de-madagascar"
+ },
+ "cupim": {
+  "kind": "movimento",
+  "by": "(c) B. Phalan, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/24639454",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "cupins batendo a cabeça nas folhas"
+ },
+ "pulgao": {
+  "kind": "ambiente",
+  "by": "13F_Panska_Petruzelova_Anna",
+  "url": "http://www.freesound.org/people/13F_Panska_Petruzelova_Anna/sounds/379249/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "aves na mata"
+ },
+ "percevejo": {
+  "kind": "movimento",
+  "by": "(c) Vermilingua_pygmaeus, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/250975191",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "percevejo voando"
+ },
+ "bichopau": {
+  "kind": "ambiente",
+  "by": "nmscher",
+  "url": "http://www.freesound.org/people/nmscher/sounds/85570/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "folhas de árvore ao vento"
+ },
+ "bichofolha": {
+  "kind": "ambiente",
+  "by": "geraeusch",
+  "url": "http://www.freesound.org/people/geraeusch/sounds/193608/",
+  "lic": "CC BY-NC",
+  "sure": true,
+  "note": "mata tropical em Taiwan"
+ },
+ "esperanca": {
+  "kind": "voz",
+  "by": "(c) Carrie Seltzer, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/179775376",
+  "lic": "cc-by",
+  "sure": true,
+  "note": ""
+ },
+ "tesourinha": {
+  "kind": "ambiente",
+  "by": "dkiller2204",
+  "url": "http://www.freesound.org/people/dkiller2204/sounds/422963/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "folhas caindo"
+ },
+ "aranha": {
+  "kind": "movimento",
+  "by": "(c) Jordan S, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/266133248",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "aranha-lobo tamborilando nas folhas"
+ },
+ "tarantula": {
+  "kind": "movimento",
+  "by": "(c) Markos de Jesus Perez Quintero, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/372836945",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "tarântula cubana esfregando as patas"
+ },
+ "escorpiao": {
+  "kind": "movimento",
+  "by": "(c) Marcello Mastroianni Albuquerque Araújo, some rights reserved (CC BY)",
+  "url": "https://www.inaturalist.org/observations/379825766",
+  "lic": "cc-by",
+  "sure": true,
+  "note": "escorpião esfregando o corpo"
+ },
+ "centopeia": {
+  "kind": "ambiente",
+  "by": "chrillz3r",
+  "url": "http://www.freesound.org/people/chrillz3r/sounds/336652/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "vento em folhas secas"
+ },
+ "caracol": {
+  "kind": "movimento",
+  "by": "(c) zorille, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/89662925",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": "caracol comendo"
+ },
+ "lesma": {
+  "kind": "ambiente",
+  "by": "Arctura",
+  "url": "http://www.freesound.org/people/Arctura/sounds/34073/",
+  "lic": "CC-BY",
+  "sure": true,
+  "note": "chuva leve nas folhas"
+ },
+ "tatubola": {
+  "kind": "ambiente",
+  "by": "Mjeno",
+  "url": "http://www.freesound.org/people/Mjeno/sounds/405139/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "folhas caindo na floresta"
+ },
+ "piolhodecobra": {
+  "kind": "ambiente",
+  "by": "Mjeno",
+  "url": "http://www.freesound.org/people/Mjeno/sounds/405135/",
+  "lic": "CC0",
+  "sure": true,
+  "note": "folhas caindo na floresta"
+ },
+ "escaravelho": {
+  "kind": "voz",
+  "by": "(c) eugene_kolupayev, some rights reserved (CC BY-NC)",
+  "url": "https://www.inaturalist.org/observations/156101818",
+  "lic": "cc-by-nc",
+  "sure": true,
+  "note": ""
+ }
+}

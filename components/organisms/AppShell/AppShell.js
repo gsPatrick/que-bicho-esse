@@ -2,10 +2,10 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { ANIMALS, CATEGORIES } from "@/lib/animals";
+import { ITEMS, SUMS, THEMES } from "@/lib/items";
 
-const groups = [...CATEGORIES.map((c) => c.id), "todos"];
-const PAGES = ["/", "/ajustes/", "/creditos/", ...["pt", "en"].flatMap((l) => [`/${l}/`, `/${l}/album/`, ...groups.map((g) => `/${l}/jogar/${g}/`)])];
+const groups = THEMES.flatMap((theme) => [...theme.groups.map((g) => g.id), theme.all]).concat(SUMS.groups.map((g) => g.id));
+const PAGES = ["/", "/ajustes/", "/creditos/", ...["pt", "en"].flatMap((l) => [`/${l}/`, `/${l}/album/`, ...THEMES.map((theme) => `/${l}/tema/${theme.id}/`), ...SUMS.operations.map((o) => `/${l}/contas/${o.id}/`), ...groups.map((g) => `/${l}/jogar/${g}/`)])];
 
 const VERSION = process.env.NEXT_PUBLIC_VERSION;
 
@@ -59,7 +59,7 @@ export default function AppShell() {
     if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator) {
       navigator.serviceWorker.register("/sw.js", { updateViaCache: "none" }).catch(() => {});
       navigator.serviceWorker.ready.then(({ active }) => {
-        setTimeout(() => active?.postMessage({ type: "guardar", pages: PAGES, media: ANIMALS.flatMap((a) => [a.photo, a.sound]).filter(Boolean) }), 4000);
+        setTimeout(() => active?.postMessage({ type: "guardar", pages: PAGES, media: ITEMS.flatMap((a) => [a.photo, a.sound]).filter(Boolean) }), 4000);
       });
       navigator.storage?.persist?.();
     }

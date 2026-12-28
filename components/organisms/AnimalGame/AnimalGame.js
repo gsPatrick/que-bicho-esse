@@ -13,31 +13,30 @@ import useAnimalSound from "@/hooks/useAnimalSound";
 import useSettings from "@/hooks/useSettings";
 import useSpeakRound from "@/hooks/useSpeakRound";
 import useSpeech from "@/hooks/useSpeech";
-import { ANIMALS } from "@/lib/animals";
-import { TEXT } from "@/lib/i18n";
+import { TEXT, THEME_TEXT, soundLabel } from "@/lib/i18n";
+import { habitatOf, itemsOfGroup, themeOfGroup } from "@/lib/items";
 import { goalColor } from "@/lib/rewards";
 import { SPEAK_TEXT } from "@/lib/speakText";
+import { drawRound, shuffled } from "@/lib/sums";
 import styles from "./AnimalGame.module.css";
 
 function buildDeck(categoryId, { hidden, shuffle }) {
-  const deck = ANIMALS.filter((a) => (categoryId === "todos" || a.category === categoryId) && !hidden.includes(a.id));
-  if (shuffle) {
-    for (let i = deck.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [deck[i], deck[j]] = [deck[j], deck[i]];
-    }
-  }
-  return deck;
+  const deck = itemsOfGroup(categoryId).filter((a) => !hidden.includes(a.id));
+  if (themeOfGroup(categoryId).id === "contas") return drawRound(deck);
+  return shuffle ? shuffled(deck) : deck;
 }
 
 /**
- * Um animal por vez: ver, ouvir, falar, conferir o nome.
+ * Um item por vez (animal, objeto, cor, número ou país): ver, ouvir, falar, conferir o nome.
  * Sem tempo, sem pontos, sem "errou" e sem som automático.
  * No modo Falar, SpeakTurn ocupa o lugar dos botões.
  */
 export default function AnimalGame({ categoryId, languageId }) {
   const t = TEXT[languageId];
-  const groupsHref = `/${languageId}`;
+  const theme = themeOfGroup(categoryId);
+  const tt = THEME_TEXT[languageId][theme.id];
+  const habitat = habitatOf(categoryId);
+  const groupsHref = theme.id === "contas" ? `/${languageId}/contas/${categoryId.split("-")[0]}` : `/${languageId}/tema/${theme.id}`;
   const { settings, ready } = useSettings();
   const sound = useAnimalSound(settings.volume);
   const speech = useSpeech(languageId, settings.volume);
@@ -86,8 +85,8 @@ export default function AnimalGame({ categoryId, languageId }) {
 
   if (!deck || !round.ready) {
     return (
-      <main className={styles.page} data-habitat={categoryId} aria-busy="true">
-        <Habitat id={categoryId} groundClass={styles.ground} />
+      <main className={styles.page} data-habitat={habitat} aria-busy="true">
+        <Habitat id={habitat} groundClass={styles.ground} />
       </main>
     );
   }
@@ -98,17 +97,17 @@ export default function AnimalGame({ categoryId, languageId }) {
   if (!animal) {
     const earned = speaking ? round.earned.map((id) => deck.find((a) => a.id === id)).filter(Boolean) : [];
     return (
-      <main className={`${styles.page} ${styles.finish}`} data-habitat={categoryId}>
-        <Habitat id={categoryId} groundClass={styles.ground} />
-        {deck.length > 0 && <Drift id={categoryId} />}
+      <main className={`${styles.page} ${styles.finish}`} data-habitat={habitat}>
+        <Habitat id={habitat} groundClass={styles.ground} />
+        {deck.length > 0 && <Drift id={habitat} />}
         <div className={styles.ending}>
           {deck.length > 0 && (
             <div className={styles.memories}>
               <Parrot mood="celebrate" crop="perched" feathers={round.goalsReached} className={styles.celebrating} />
-              {(earned.length ? earned : deck).slice(-3).map((a) => <img key={a.id} src={a.photo} alt="" />)}
+              {(earned.length ? earned : deck).slice(-3).map((a) => <img key={a.id} src={a.solvedPhoto || a.photo} alt="" />)}
             </div>
           )}
-          <h1>{deck.length ? t.finished : t.empty}</h1>
+          <h1>{deck.length ? tt.finished : tt.empty}</h1>
           <div className={styles.choices}>
             {deck.length > 0 && <Button variant="primary" onClick={() => { round.restart(); goTo(0); }}>{t.again}</Button>}
             {speaking && <Button href={`/${languageId}/album`} variant="sunny">{SPEAK_TEXT[languageId].album}</Button>}
@@ -134,11 +133,11 @@ export default function AnimalGame({ categoryId, languageId }) {
   }
 
   return (
-    <main className={`${styles.page} ${speaking ? styles.speaking : ""}`} data-habitat={categoryId}>
-      <Habitat id={categoryId} groundClass={styles.ground} />
+    <main className={`${styles.page} ${speaking ? styles.speaking : ""}`} data-habitat={habitat}>
+      <Habitat id={habitat} groundClass={styles.ground} />
 
       <header className={styles.top}>
-        <Button href={groupsHref} variant="plain"><Icon name="grid" /> {t.groups}</Button>
+        <Button href={groupsHref} variant="plain"><Icon name="grid" /> {theme.id === "contas" ? t.levels : t.groups}</Button>
         {speaking && (
           <GoalFeathers
             filled={round.filled}
@@ -151,15 +150,15 @@ export default function AnimalGame({ categoryId, languageId }) {
       </header>
 
       <div className={styles.stage}>
-        <div className={styles.picture}>
+        <div className={`${styles.picture} ${animal.whole ? styles.whole : ""}`} data-theme={theme.id}>
           <Parrot mood={mood} crop="perched" feathers={round.goalsReached} className={styles.companion} />
           {slide.under && <img src={slide.under} alt="" className={styles.card} />}
-          <img key={animal.id} src={animal.photo} alt={revealed || done ? name : t.hiddenPhoto} className={`${styles.card} ${styles[slide.from]}`} />
+          <img key={animal.id} src={(revealed || done) && animal.solvedPhoto ? animal.solvedPhoto : animal.photo} alt={revealed || done ? name : animal.say?.[languageId] || tt.hidden} className={`${styles.card} ${styles[slide.from]}`} />
         </div>
       </div>
 
       {/* Posições fixas: nenhum botão muda de lugar enquanto o animal está na tela. */}
-      <section className={styles.panel} aria-label={t.animal}>
+      <section className={styles.panel} aria-label={theme.name[languageId]}>
         {speaking ? (
           <SpeakTurn
             key={animal.id}
@@ -178,7 +177,7 @@ export default function AnimalGame({ categoryId, languageId }) {
           <>
             <div className={styles.sign}>
               <NameReveal
-                question={t.title}
+                question={tt.question}
                 name={name}
                 support={languageId === "en" && settings.showPortuguese ? animal.name.pt : null}
                 revealed={revealed}
@@ -189,14 +188,15 @@ export default function AnimalGame({ categoryId, languageId }) {
             <div className={styles.main}>
               {animal.sound && <Button variant="sunny" aria-pressed={isPlaying} rippling={isPlaying} onClick={() => { speech.hush(); if (isPlaying) sound.stop(); else sound.play(animal.sound); }}>
                 <Icon name={isPlaying ? "stop" : "sound"} />
-                {failed ? <span role="status" className={styles.error}>{t.soundFailed}</span> : (isPlaying ? t.stopSound : t.hearSound)}
+                {failed ? <span role="status" className={styles.error}>{t.soundFailed}</span> : soundLabel(animal, languageId, isPlaying)}
               </Button>}
+              {animal.say && speech.available && <Button variant="sunny" onClick={() => speech.speak(animal.say[languageId])}><Icon name="sound" /> {tt.sound}</Button>}
               <Button
                 variant="primary"
                 disabled={revealed && !speech.available}
                 onClick={revealed ? () => { sound.stop(); speech.speak(name); } : reveal}
               >
-                {revealed ? t.hearName : t.showName}
+                {revealed ? tt.hearAnswer || t.hearName : tt.answer || t.showName}
               </Button>
             </div>
 

@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import Button from "@/components/atoms/Button/Button";
 import useProgress from "@/hooks/useProgress";
-import { ANIMALS } from "@/lib/animals";
+import { ITEMS } from "@/lib/items";
+import { sumTitle } from "@/lib/sums";
 import { GOAL_SIZES, statsFor } from "@/lib/rewards";
 import styles from "./AdultProgress.module.css";
 
@@ -35,7 +36,8 @@ export default function AdultProgress() {
     if (step === "confirm") cancel.current?.querySelector("button")?.focus();
   }, [step]);
 
-  const rows = ANIMALS
+  const sums = [...new Set(["pt", "en"].flatMap((l) => Object.keys(progress.animals[l])))].filter((id) => id.startsWith("conta-")).map((id) => ({ id, name: { pt: sumTitle(id) } })).filter((sum) => sum.name.pt);
+  const rows = [...ITEMS, ...sums]
     .map((a) => ({ id: a.id, name: a.name.pt, pt: statsFor(progress, "pt", a.id), en: statsFor(progress, "en", a.id) }))
     .filter((row) => row.pt.tries + row.en.tries > 0);
   const canReset = rows.length > 0 || progress.goalsReached > 0;
@@ -73,7 +75,7 @@ export default function AdultProgress() {
       {rows.length > 0 ? (
         <table className={styles.table}>
           <caption>“2 de 3”: acertou 2 vezes em 3 tentativas.</caption>
-          <thead><tr><th scope="col">Animal</th><th scope="col">Português</th><th scope="col">Inglês</th></tr></thead>
+          <thead><tr><th scope="col">Nome</th><th scope="col">Português</th><th scope="col">Inglês</th></tr></thead>
           <tbody>
             {rows.map((row) => <tr key={row.id}><th scope="row">{row.name}</th><Result {...row.pt} /><Result {...row.en} /></tr>)}
           </tbody>
